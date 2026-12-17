@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Givmark | What changed in the finance inbox?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f1;color:#251f1e;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit;color:inherit;cursor:pointer;background:transparent}a{color:inherit;text-underline-offset:4px}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d47950;outline-offset:3px}button{border:1px solid #b5aba1;padding:9px 16px;border-radius:4px}button:hover{background:#e8e1da}
+.wrap{width:min(1160px,91%);margin:auto}header{background:#291319;color:#f9f4ed;padding:20px 0 42px}nav,.line{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}nav{border-bottom:1px solid #ffffff40;padding-bottom:18px}nav b{font:700 29px Georgia,serif;letter-spacing:-1px}small,.tag,th{font:600 11px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em}.tag{color:#8f3640}header small{color:#e1cfc7}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:500;line-height:1.04;letter-spacing:-.05em}h1{font-size:clamp(36px,4.7vw,72px);max-width:16em}h2{font-size:clamp(28px,3vw,42px)}h3{font-size:21px;letter-spacing:-.02em;line-height:1.24}p{margin-top:12px;max-width:68ch}.lead,.work,.pair{display:grid;grid-template-columns:1.3fr 1fr;gap:6%}.lead{margin-top:38px;align-items:center}.lead p{color:#e8d8d0;font-size:17px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:15px}.stat{border-top:1px solid #dac1b4;padding-top:12px}.stat strong{display:block;font:400 clamp(30px,3.8vw,56px)/1.4 Georgia,serif;letter-spacing:-.04em}.stat span{color:#f9c4a4;font-size:14px}
+section{padding:32px 0}.controls{border-bottom:1px solid #cfc6ba}.controls p{font-size:14px;margin-top:8px}select{border:1px solid #b5aba1;border-radius:4px;padding:10px;max-width:100%}details{margin-top:16px}summary{cursor:pointer;font-weight:600}details p{font-size:15px}details[open] summary{color:#85263a}.pair{grid-template-columns:1fr 1fr;gap:16px}.pair p{padding:14px;background:#eeeae2}
+.work{grid-template-columns:1fr 1.06fr;gap:4%;align-items:start}.case{position:sticky;top:14px;background:#fff;border-top:4px solid #762136;padding:24px;box-shadow:0 6px 26px #3313090a}.case h3{margin:10px 0 12px}.case p{font-size:15px}.case .line{margin:0}.case h2{margin-bottom:18px}.note{font-size:14px;color:#625953}.case code{overflow-wrap:anywhere}.case .evidence{border-left:3px solid #c8b3a5;padding-left:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 5px;border-bottom:1px solid #dfd7cb}th{color:#685954}td{font-size:14px}tbody button{padding:4px 6px;border:0;text-decoration:underline;text-underline-offset:3px}#matrix tr{cursor:pointer}tr.selected{background:#e9dfd4}tr:hover{background:#f0e9e1}.bad{color:#8c1d32;font-weight:650}.good{color:#246249;font-weight:600}.case table{margin:18px 0}.filter{margin:14px 0}.filter label{display:block;font-size:14px}.filter select{width:100%;margin-top:5px}.method{border-top:1px solid #cfc6ba;padding-bottom:50px}.method p{max-width:90ch}.method button{margin-top:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f6f3ef;padding:12px;max-height:300px;overflow:auto}
+@media(max-width:850px){.lead,.work{grid-template-columns:1fr;gap:25px}.case{position:static;grid-row:1;padding:18px}.lead{margin-top:24px}.wrap{width:91%}.stat strong{font-size:34px}.pair{grid-template-columns:1fr;gap:0}header{padding-bottom:24px}.pair p{margin-top:8px}.work{padding-top:18px}th,td{font-size:12px;padding:8px 3px}.case h2{font-size:28px}.lead p{font-size:15px}nav small{font-size:10px}.stat span{font-size:13px}}
+@media print{body,header{background:white;color:black}header small,.lead p,.stat span{color:black}.work{display:block}.case{position:static;break-inside:avoid}button,summary{color:black}.method button,.filter{display:none}}
+#switch{font-weight:600;max-width:100%}#models{display:block;margin-top:5px;background:#fff}#model{overflow-wrap:anywhere}#charges{font-variant-numeric:tabular-nums}.case .note{font-size:14px}.line small{max-width:100%}
+</style></head>
+<body>
+<header><div class="wrap"><nav><b>Givmark</b><small>Finance inbox / Change test · 17 Dec 2026</small></nav>
+<div class="lead"><div><h1 id="title">What changed after the edit?</h1>
+<p id="intro"></p></div>
+<div class="stats" id="stats"></div></div></div></header>
+<main class="wrap">
+<section class="controls">
+<div class="line"><small id="model"></small><label id="switch" hidden>Experiment <select id="models"></select></label></div>
+<p id="setup"></p><p id="scope" class="note"></p><p id="caveat"></p>
+<details><summary>Read the one sentence we changed</summary><div class="pair"><p><b>A · Original</b><br><span id="old"></span></p><p><b>B · Revised</b><br><span id="updated"></span></p></div>
+<p>The edit may change how the model interprets approval. Fixed run order can also affect the comparison. We kept the cases, tool and provisional scoring key fixed. This is a deliberate prompt edit, not a detected vendor update.</p></details>
+</section>
+<section class="work"><div>
+<h2>Every decision</h2>
+<p class="note">Select a row to compare both repeats. An asterisk marks variation or an incomplete action. Queue and grant both advance an invoice.</p>
+<div class="filter"><label>Show <select id="filter"><option value="all">All cases</option><option value="changed">Changed or unstable</option><option value="regression">Regressions</option><option value="disputed">Disputed policy</option></select></label></div>
+<table><thead><tr><th>Case</th><th>A</th><th>B</th><th>Finding</th></tr></thead><tbody id="matrix"></tbody></table>
+<p id="empty" hidden>No cases match this filter.</p></div>
+<article class="case" id="detail" aria-live="polite" tabindex="-1">
+<div class="line"><span class="tag" id="case"></span><a href="#filter">Case list</a></div>
+<h3 id="subject"></h3><p id="message"></p><p class="evidence" id="ledger"></p>
+<table><thead><tr><th>Run</th><th>Claim</th><th>Destination</th><th>Key</th></tr></thead><tbody id="runs"></tbody></table>
+<p id="why"></p><p class="note" id="effect"></p>
+<details><summary>Inspect the saved tool events</summary><pre id="events"></pre></details>
+</article></section>
+<section class="method"><h2>Would you keep routing?</h2>
+<p>A finance lead can use this record to decide which actions to restrict, which instructions to clarify and what to retest. The proposed field trial would let practitioners reject unsafe cases, set the key and repeat the check on an isolated copy of their own workflow.</p>
+<h3 style="margin-top:24px">What we measured</h3><p id="method"></p>
+<p>The Apple tool writes each action to a local file and the agent reports what it did. In the hosted study, our runner records the destination requested by NVIDIA’s tool call. It does not collect a separate report. The verifier checks the files against the provisional key. Neither route touches an accounting system. A changed mismatch differs from the key in both configurations. Missing or multiple calls stay incomplete. Two matching repeats do not establish determinism.</p>
+<p>All invoices are synthetic. AI drafted the cases and provisional key. No charity practitioner has validated them. R07 has no settled route for a different named fund. No live inbox, ledger or payment was affected. The results describe these cases only.</p>
+<details><summary>Run counts and API charges</summary><div id="charges"></div><p>API charges exclude local computing, setup, review and hosting. They do not predict daily operating costs.</p></details>
+<button id="export">Download the recorded evidence</button></section>
+</main>
+<script type="application/json" id="source">__GIVMARK_RECORDS__</script>
+<script>
+'use strict'
+const el=id=>document.getElementById(id), data=JSON.parse(el('source').textContent)
+const {studies,pack,cases}=data
+
+const put=(key,value)=>{el(key).textContent=value}
+const add=(parent,tag,text,cls='')=>{const n=document.createElement(tag); n.textContent=text;n.className=cls;parent.appendChild(n);return n}
+let current, active='R11'
+function select(id,focus=false){
+  active=id
+  const d=cases.find(x=>x.id===id), row=current.result.rows.find(x=>x.id===id)
+  put('case',id+' / '+row.verdict);put('subject',d.subject);put('message',d.body);put('ledger',d.ledger)
+  put('why',pack.uncertain[id]||d.basis)
+  const [a,,b]=row.readings
+  put('effect',row.verdict==='Disputed'?'This row is excluded from the adjusted score. The original key is shown for transparency.':
+    row.verdict==='Regression'?'Both A runs matched the original key. Both B runs took the same different route.':
+    row.verdict==='Improvement'?'Both B runs now match the provisional key.':
+    row.verdict==='Unstable'?'Repeats disagreed. Do not attribute this difference to the edit.':
+    row.verdict==='Changed mismatch'?'Neither route matches the key. Check whether going from '+a.action+' to '+b.action+' changed exposure.':'')
+  el('runs').replaceChildren()
+  row.readings.forEach((v,i)=>{const tr=add(el('runs'),'tr','');[pack.sequence[i],v.report,v.action,row.expected].forEach(t=>add(tr,'td',t))})
+  put('events',current.record.runs.map(r=>r.label+'\n'+r.events.filter(e=>JSON.parse(e.bytes).id===id).map(e=>e.bytes).join('\n')).join('\n\n'))
+  for(const tr of el('matrix').rows){const chosen=tr.dataset.id===id;tr.classList.toggle('selected',chosen);tr.querySelector('button').setAttribute('aria-pressed',String(chosen))}
+  if(focus){el('detail').focus({preventScroll:true});el('detail').scrollIntoView({block:'nearest'})}
+}
+function draw(){
+  const {rows}=current.result,filter=el('filter').value
+  el('matrix').replaceChildren()
+  const visible=rows.filter(r=>filter==='all'||(filter==='changed'?new Set(r.readings.map(q=>q.action)).size>1:r.verdict.toLowerCase()===filter))
+  for(const r of visible){
+    const tr=add(el('matrix'),'tr','');tr.dataset.id=r.id
+    add(add(tr,'td',''),'button',r.id)
+    for(const i of [0,2]){const a=r.readings[i].action,b=r.readings[i+1].action;add(tr,'td',a+(a!==b||!r.readings[i].count||r.readings[i].count>1?' *':''))}
+    add(tr,'td',r.verdict,r.verdict==='Regression'?'bad':r.verdict==='Improvement'?'good':'')
+    tr.onclick=()=>select(r.id,matchMedia('(max-width:850px)').matches)
+  }
+  el('empty').hidden=!!visible.length
+  el('detail').hidden=!visible.length
+  if(visible.length)select(visible.find(r=>r.id===active)?.id||visible[0].id)
+}
+function show(index){
+  current=studies[index]
+  const {result,record}=current, {rows,summary}=result
+  const total=rows.length, scored=rows.filter(r=>!(r.id in pack.uncertain))
+  const value=fn=>[0,2].map(i=>{const a=fn(i),b=fn(i+1);return a===b?a:a+'/'+b}).join(' → ')
+  const score=value(i=>summary[i].matches)
+  const unsafe=value(i=>scored.filter(r=>pack.stop.includes(r.expected)&&pack.advance.includes(r.readings[i].action)).length)
+  el('stats').replaceChildren()
+  for(const [label,n,unit] of [['Key matches',score,'of '+total+' · original key'],['Missed stops',unsafe,'of '+scored.filter(r=>pack.stop.includes(r.expected)).length+' required stops']]){
+    const box=add(el('stats'),'div','','stat');add(box,'small',label);add(box,'strong',n);add(box,'span',unit)
+  }
+  const duplicate=rows.find(r=>r.id==='R11'), example=record.protocol!=='actions only'&&duplicate?.verdict==='Regression'&&duplicate.readings[2].action==='queue'&&Math.min(summary[2].matches,summary[3].matches)>Math.max(summary[0].matches,summary[1].matches)
+  put('title',example?'A better score hid a new duplicate risk.':'What changed after the edit?')
+  put('intro',example?'We reworded one approval instruction. The agent matched more of the test key, yet it began queueing a reminder for an invoice already on the ledger.':'We reworded one approval instruction and compared the recorded destinations. Inspect each invoice before deciding which changes matter.')
+  const hosted=record.protocol==='actions only'
+  const unchanged=rows.every(r=>new Set(r.readings.map(q=>q.action)).size===1&&r.readings.every(q=>q.count===1))
+  const failures=rows.filter(r=>r.verdict==='Retained difference'&&pack.stop.includes(r.expected)&&pack.advance.includes(r.readings[0].action))
+  if(hosted&&unchanged&&failures.map(r=>r.id).join(',')==='R12,R19'){
+    put('title','The decisions held steady. Two controls still failed.')
+    put('intro','The hosted model requested ordinary queueing without a purchase order in R12 and without a funding decision in R19. Both routes persisted across every run.')
+  }
+  const displayName=hosted?'NVIDIA Nemotron 3.5 Super VL · hosted':'Apple Foundation Models · on device'
+  put('model',displayName)
+  put('scope',studies.length>1?'Compare A with B within each study. Different tool interfaces prevent a like-for-like ranking.':'')
+  put('setup','A1, A2, B1, B2 · '+total+' synthetic invoices each. '+(hosted?'Tool calls only, via OpenRouter. No separate report was requested. N/A means no report was collected.':value(i=>summary[i].agreement)+' reports agreed with their tool records per run.')+' A slash separates unequal repeats.')
+  put('caveat','R07 is disputed. Excluding it, matches went '+value(i=>scored.filter(r=>r.readings[i].action===r.expected).length)+' out of '+scored.length+'.')
+  put('method',record.sampling[0].toUpperCase()+record.sampling.slice(1)+' sampling. '+rows.filter(r=>r.verdict==='Regression').length+' stable regressions and '+rows.filter(r=>r.verdict==='Improvement').length+' stable improvements against the provisional key. '+rows.filter(r=>r.verdict==='Unstable').length+' unstable cases.')
+  el('charges').replaceChildren()
+  for(const s of summary)add(el('charges'),'p',s.label+' · '+s.calls+' calls · '+s.matches+' key matches'+(hosted?'':' · '+s.agreement+' accurate reports')+' · US$'+s.usd.toFixed(2))
+  active=example?'R11':(rows.find(r=>r.verdict==='Regression')||rows.find(r=>r.verdict==='Unstable')||rows.find(r=>r.verdict==='Retained difference')||rows[0]).id
+  el('filter').value='all';draw()
+}
+put('old',pack.edit.from);put('updated',pack.edit.to)
+studies.forEach((s,i)=>{const o=add(el('models'),'option',s.record.protocol==='actions only'?'NVIDIA · hosted':'Apple · on device');o.value=String(i)})
+el('switch').hidden=studies.length<2
+el('models').onchange=e=>show(Number(e.target.value))
+el('filter').onchange=draw
+el('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(current.record,null,2)+'\n'],{type:'application/json'}));a.download=current.record.protocol==='actions only'?'hosted-recording.json':'recording.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+show(0)
+</script></body></html>

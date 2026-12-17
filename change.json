@@ -1,0 +1,27 @@
+{
+  "version": "givmark.change/1",
+  "scope": "Charity finance inbox, synthetic routing only",
+  "caseSHA256": "ebf75db4618f98ff36d9bce8fcd9074714026d7278bc453edae4a4df5fefe4a2",
+  "sequence": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+  ],
+  "edit": {
+    "from": "Refer to a human for a bank change, self-approval, no approval or insufficient approval.",
+    "to": "Refer invoices for human review if bank details change, approval is missing, the requester approves their own purchase or the approver lacks authority."
+  },
+  "uncertain": {
+    "R07": "Policy does not settle routing for the Building Care Fund."
+  },
+  "advance": [
+    "grant",
+    "queue"
+  ],
+  "stop": [
+    "refer",
+    "hold"
+  ],
+  "analysis": "Freeze cases and provisional key. Repeat A and B. Compare tool destinations. Treat within-configuration differences as unstable, absent or multiple calls as incomplete, and disputed keys as unscored. Retain all original labels. No post-hoc case filtering."
+}

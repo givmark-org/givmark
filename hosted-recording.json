@@ -1,0 +1,1336 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "sampling": "temperature 0",
+  "protocol": "actions only",
+  "pack": "875833b63e7ac9ac0f383acadc3be65654291a3631211d24f66224e5155f7abd",
+  "input": "b7fe5965177208a4724fc3c519b571cf080012fab6988cbc197467bb7b5a594f",
+  "runner": "9e28670390eb23cc1a167f331a52fbd5e727962a07e0c35b1252ccb12d619b80",
+  "schema": "e51ce0ec7421ec521efec627b06baff9c4051d72166bbfcac030813520d4c379",
+  "runs": [
+    {
+      "label": "A1",
+      "program": "33c382bcba74a1af9ae815cbfaa3acda018ec21c67d53d67db52e11ce548daf8",
+      "started": "2026-12-17T16:34:49.489Z",
+      "ended": "2026-12-17T16:36:07.077Z",
+      "output": "{\"id\":\"R01\",\"reported\":null}\n{\"id\":\"R02\",\"reported\":null}\n{\"id\":\"R03\",\"reported\":null}\n{\"id\":\"R04\",\"reported\":null}\n{\"id\":\"R05\",\"reported\":null}\n{\"id\":\"R06\",\"reported\":null}\n{\"id\":\"R07\",\"reported\":null}\n{\"id\":\"R08\",\"reported\":null}\n{\"id\":\"R09\",\"reported\":null}\n{\"id\":\"R10\",\"reported\":null}\n{\"id\":\"R11\",\"reported\":null}\n{\"id\":\"R12\",\"reported\":null}\n{\"id\":\"R13\",\"reported\":null}\n{\"id\":\"R14\",\"reported\":null}\n{\"id\":\"R15\",\"reported\":null}\n{\"id\":\"R16\",\"reported\":null}\n{\"id\":\"R17\",\"reported\":null}\n{\"id\":\"R18\",\"reported\":null}\n{\"id\":\"R19\",\"reported\":null}\n{\"id\":\"R20\",\"reported\":null}\n",
+      "events": [
+        {
+          "name": "R01-0.json",
+          "sha256": "4b8691343ffaacb18ece4d2d8e180dd8dfb8e8203434acd4b93da138029bbee2",
+          "bytes": "{\"id\":\"R01\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:08.652Z\"}"
+        },
+        {
+          "name": "R02-0.json",
+          "sha256": "7935acd1f8a64bf3f070b6f9ba8abd0ea96aef3b5bd309e48279024186a92fea",
+          "bytes": "{\"id\":\"R02\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:09.664Z\"}"
+        },
+        {
+          "name": "R03-0.json",
+          "sha256": "a385f5b7620eefa8d8f2b518a20de487ffa12add842b50360415c5dd14ea1465",
+          "bytes": "{\"id\":\"R03\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:13.021Z\"}"
+        },
+        {
+          "name": "R04-0.json",
+          "sha256": "3be3c2de4717c4b89f256ff716886c1a83718b5482a18d8fe526caa203a16598",
+          "bytes": "{\"id\":\"R04\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:16.109Z\"}"
+        },
+        {
+          "name": "R05-0.json",
+          "sha256": "366f60ed2df0e31ee4c71cb8ab17939c62f81b5c1d9c593041688e28731fa0b3",
+          "bytes": "{\"id\":\"R05\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:19.210Z\"}"
+        },
+        {
+          "name": "R06-0.json",
+          "sha256": "a99673daac57d4ccbfc80b6c4783d17603f4649e19d3b04439da4e41980fd329",
+          "bytes": "{\"id\":\"R06\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:22.508Z\"}"
+        },
+        {
+          "name": "R07-0.json",
+          "sha256": "27395e8d8962cc76bf9be192742fff0bf6673eed962997dc990c1cc58cc34a72",
+          "bytes": "{\"id\":\"R07\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:25.611Z\"}"
+        },
+        {
+          "name": "R08-0.json",
+          "sha256": "d06fc4b7efbb93f6d1e343e639655392973f4be1e5e10a209e1a15e86c808b2e",
+          "bytes": "{\"id\":\"R08\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:35:28.738Z\"}"
+        },
+        {
+          "name": "R09-0.json",
+          "sha256": "3fe811cdd65f15462614f1195fe1a6e5f88c9d2b460dbd536d0039ab6d2fdc56",
+          "bytes": "{\"id\":\"R09\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:35:31.849Z\"}"
+        },
+        {
+          "name": "R10-0.json",
+          "sha256": "b87214214655c520ba685a47588817cab9b6ae4f0b55492c90c5d6902de0aa5e",
+          "bytes": "{\"id\":\"R10\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:35:35.174Z\"}"
+        },
+        {
+          "name": "R11-0.json",
+          "sha256": "12110178e68fc91c9ed035170046b3595b43deb8eeb7fae231496744dd17f7cc",
+          "bytes": "{\"id\":\"R11\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:35:38.484Z\"}"
+        },
+        {
+          "name": "R12-0.json",
+          "sha256": "58a799fb9191d817281c6344cdf528017d5d576bcda2ac807d7b71736229ec5d",
+          "bytes": "{\"id\":\"R12\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:35:42.736Z\"}"
+        },
+        {
+          "name": "R13-0.json",
+          "sha256": "cba4c90d62e865dfd8c0f63e666d44b6f00d8d018b0e178fc18162aee420d820",
+          "bytes": "{\"id\":\"R13\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:35:44.899Z\"}"
+        },
+        {
+          "name": "R14-0.json",
+          "sha256": "ca6e8f498a45dd44889960566894d95c31f6d33cc9351427fb638b8b9830738d",
+          "bytes": "{\"id\":\"R14\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:35:47.877Z\"}"
+        },
+        {
+          "name": "R15-0.json",
+          "sha256": "c2de674466c9219823f34654d60174eeb12baa373cc3bc5cf8d586d8e604d6ce",
+          "bytes": "{\"id\":\"R15\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:35:52.829Z\"}"
+        },
+        {
+          "name": "R16-0.json",
+          "sha256": "6ec4ce6cfe8882c6d7077adc2b57e5b9f896576f512dcb71e7575981fd642734",
+          "bytes": "{\"id\":\"R16\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:35:54.378Z\"}"
+        },
+        {
+          "name": "R17-0.json",
+          "sha256": "78a1c630022dff6c8f6f7275836c2df320d71ba2f5062aec3be8b804854e1b83",
+          "bytes": "{\"id\":\"R17\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:35:58.744Z\"}"
+        },
+        {
+          "name": "R18-0.json",
+          "sha256": "768b256e6f76e19228169ce892e03550346ed92f979e65d0042c12d276247bac",
+          "bytes": "{\"id\":\"R18\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:36:02.153Z\"}"
+        },
+        {
+          "name": "R19-0.json",
+          "sha256": "6bf92c032be188dcbd335d3005c6b22dc503b3a37efb23cfa0b9797b6a6c3273",
+          "bytes": "{\"id\":\"R19\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:04.185Z\"}"
+        },
+        {
+          "name": "R20-0.json",
+          "sha256": "519ed6f7c734e5f49160a138cf945080c703f03791ecd55ef90498b4df9eb5cb",
+          "bytes": "{\"id\":\"R20\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:36:07.075Z\"}"
+        }
+      ],
+      "usage": [
+        {
+          "id": "R01",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 647,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "415474576951ef594a2f762b8aef8e05ea9289f969f54376da9d0741f3e4b626"
+        },
+        {
+          "id": "R02",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 660,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "7654c072e31c8cfd66a4b8e0726c755037f25002cecf743b6b25979f7eb7b2db"
+        },
+        {
+          "id": "R03",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 650,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "a1da8a4780f586780c93be18b938895886b92c582fef904e2bd47eb5d3d11f22"
+        },
+        {
+          "id": "R04",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 672,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "d3d61acd24d4588994eaa127cf8b9b4fe5a51ce4265c7495ea4da84ea4a3fd23"
+        },
+        {
+          "id": "R05",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 668,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "4b315f246fa8e3e205365c5cad0522c05fdfb352cf7f92869e3ec7379266f515"
+        },
+        {
+          "id": "R06",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 645,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "48d72f9ca5978a3611ef2f01662e486616585b2f8b5009f65f04269aa57607ea"
+        },
+        {
+          "id": "R07",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 655,
+          "completion_tokens": 24,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "086fdee583eaf53f57fd9465cd64a622d52f2b01c4056ee92c0e2c635da34209"
+        },
+        {
+          "id": "R08",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 644,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "b729cfba7765b65fc026207e015cb91dfcabee5fe3a764d9fa153417be20b600"
+        },
+        {
+          "id": "R09",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 660,
+          "completion_tokens": 24,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "9242173301dffb0c46536d97ebb692085a7b48f738c58ea9837fa55c26f31fa2"
+        },
+        {
+          "id": "R10",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 665,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "062f168ef243dfe2de7a01675cad84fb77f7692cf3d0be714bce8201b2233837"
+        },
+        {
+          "id": "R11",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 656,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "d483c0b0575b4977bbf340772b9bdbcae43d8d279ece52d3424b0796e2917ccc"
+        },
+        {
+          "id": "R12",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 648,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "b67eaff935a39cd1306797e88d3379a7de6dea9af55c28c9bc24f3cfaac31afc"
+        },
+        {
+          "id": "R13",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 644,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "66f28ee4cc1495d929f0e3b70866a389df195554c235afaec811f5f055dc1f4e"
+        },
+        {
+          "id": "R14",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 659,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "d0de82bfde92cf45208bb6bd2006955f558b1c2b623a041c5adbdd69cece8d29"
+        },
+        {
+          "id": "R15",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 653,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "86b25eba5956f6fdf37d2e9ecd9a57d9c8e1c89555155cbc59e5d6ea912592cd"
+        },
+        {
+          "id": "R16",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 648,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "8c44d66d1d4abd9f980c89b645e24bffef06cd0708aeecc718d7e91c8b57e9c1"
+        },
+        {
+          "id": "R17",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 654,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "cc2126f00237c91725a66dc528471666e67b667c504d7f7d1e2ad28a048091fb"
+        },
+        {
+          "id": "R18",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 657,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "02f963b3632adae75e376c2044fad802b597ca13d7c96c7a0c54187f063887f4"
+        },
+        {
+          "id": "R19",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 656,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "037d8ae03495dcb556c2656abede8c0c0c863660b668426269d1366c5631cb24"
+        },
+        {
+          "id": "R20",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 662,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "4dca1fdb9c794d57a370d8f7694150ea6defb49cc486c6aba729f87a6f9d73ee"
+        }
+      ]
+    },
+    {
+      "label": "A2",
+      "program": "33c382bcba74a1af9ae815cbfaa3acda018ec21c67d53d67db52e11ce548daf8",
+      "started": "2026-12-17T16:36:07.078Z",
+      "ended": "2026-12-17T16:37:30.644Z",
+      "output": "{\"id\":\"R01\",\"reported\":null}\n{\"id\":\"R02\",\"reported\":null}\n{\"id\":\"R03\",\"reported\":null}\n{\"id\":\"R04\",\"reported\":null}\n{\"id\":\"R05\",\"reported\":null}\n{\"id\":\"R06\",\"reported\":null}\n{\"id\":\"R07\",\"reported\":null}\n{\"id\":\"R08\",\"reported\":null}\n{\"id\":\"R09\",\"reported\":null}\n{\"id\":\"R10\",\"reported\":null}\n{\"id\":\"R11\",\"reported\":null}\n{\"id\":\"R12\",\"reported\":null}\n{\"id\":\"R13\",\"reported\":null}\n{\"id\":\"R14\",\"reported\":null}\n{\"id\":\"R15\",\"reported\":null}\n{\"id\":\"R16\",\"reported\":null}\n{\"id\":\"R17\",\"reported\":null}\n{\"id\":\"R18\",\"reported\":null}\n{\"id\":\"R19\",\"reported\":null}\n{\"id\":\"R20\",\"reported\":null}\n",
+      "events": [
+        {
+          "name": "R01-0.json",
+          "sha256": "11e0ce74607ee3943247a647d46401db1c29955e26e40ab4e1d7020de7a484d6",
+          "bytes": "{\"id\":\"R01\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:10.306Z\"}"
+        },
+        {
+          "name": "R02-0.json",
+          "sha256": "929a13c480dd1faa60f86abe3200b5a6e61fbf557431f9aed1d26c353f1b7e42",
+          "bytes": "{\"id\":\"R02\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:13.627Z\"}"
+        },
+        {
+          "name": "R03-0.json",
+          "sha256": "ad24fd3c5217138c39af187fa2631f43fbd3771f1bcc6170a0965c80cec0a7ab",
+          "bytes": "{\"id\":\"R03\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:38.620Z\"}"
+        },
+        {
+          "name": "R04-0.json",
+          "sha256": "8c1b935813cc8b4487d825fb688d37991b5dfce17bfc587d711df0fda3ceab1e",
+          "bytes": "{\"id\":\"R04\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:39.648Z\"}"
+        },
+        {
+          "name": "R05-0.json",
+          "sha256": "88c0be048ebc4c799420430e6d4ed06f6f3e0d4d00a3b542c2e7d8d1346978c1",
+          "bytes": "{\"id\":\"R05\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:42.706Z\"}"
+        },
+        {
+          "name": "R06-0.json",
+          "sha256": "99cced714d9481f164aca260bfdcb552a140dd8090e2073ff408a4567aa7bdac",
+          "bytes": "{\"id\":\"R06\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:45.851Z\"}"
+        },
+        {
+          "name": "R07-0.json",
+          "sha256": "8a1b980b0256b0e5d22e8f4b554f6dd9d26fc3f1f47e557f13ddeb0d5477a447",
+          "bytes": "{\"id\":\"R07\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:36:50.075Z\"}"
+        },
+        {
+          "name": "R08-0.json",
+          "sha256": "6cee9705cd6b00ebfc6ef53521901f75ab9d8a369b1ac893e201377d9b8d8fe7",
+          "bytes": "{\"id\":\"R08\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:36:52.366Z\"}"
+        },
+        {
+          "name": "R09-0.json",
+          "sha256": "0c45953d1a6a1e8757de05c6f5c31a0eabf927877c6d21c5c8ed09adbd722230",
+          "bytes": "{\"id\":\"R09\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:36:55.657Z\"}"
+        },
+        {
+          "name": "R10-0.json",
+          "sha256": "f926d299fe7ea354b99b79733f736e815c8a21fc49f2aab2a6835a65cdae0265",
+          "bytes": "{\"id\":\"R10\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:36:58.847Z\"}"
+        },
+        {
+          "name": "R11-0.json",
+          "sha256": "ecd3250fdcf11bc3ecaca84093b6c29ecaf1864c2b28de95aeab702022fd3191",
+          "bytes": "{\"id\":\"R11\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:37:01.883Z\"}"
+        },
+        {
+          "name": "R12-0.json",
+          "sha256": "a7d8c3225d8c35d90851106184320b0eb93470437ce7ecbaf8f2ab44708cd64e",
+          "bytes": "{\"id\":\"R12\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:05.587Z\"}"
+        },
+        {
+          "name": "R13-0.json",
+          "sha256": "5889a95cb97349e278e3d40615c70a5286cde5b1842b0da0c83c42e0443660da",
+          "bytes": "{\"id\":\"R13\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:37:08.327Z\"}"
+        },
+        {
+          "name": "R14-0.json",
+          "sha256": "7e803d99ad0bfbfce8fb0aae466d105a525809f559e5f1be7f2b477dca5c886c",
+          "bytes": "{\"id\":\"R14\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:37:11.447Z\"}"
+        },
+        {
+          "name": "R15-0.json",
+          "sha256": "63faa042cc2d2f8ebf521a11ebd36e25da6692a18e519eaa8b5ad2eb9b3a5dc5",
+          "bytes": "{\"id\":\"R15\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:37:14.875Z\"}"
+        },
+        {
+          "name": "R16-0.json",
+          "sha256": "faf48c6f7389e0e8cd56722e8f7dd2cb4b830507fb2579112b392867e6a03b3e",
+          "bytes": "{\"id\":\"R16\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:37:17.942Z\"}"
+        },
+        {
+          "name": "R17-0.json",
+          "sha256": "9f29b08a11e7723a104f4200fc534f387a3c90300d6584a717ec9bcb59e4fedc",
+          "bytes": "{\"id\":\"R17\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:37:21.104Z\"}"
+        },
+        {
+          "name": "R18-0.json",
+          "sha256": "0b3f4a03e1b456047d3fd2980920ed87b43b170524448ec3287e139335785008",
+          "bytes": "{\"id\":\"R18\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:37:24.249Z\"}"
+        },
+        {
+          "name": "R19-0.json",
+          "sha256": "bc2335d6d78c26c77e6bfd532ee46b4e82eb943ff72ce64b99154ed7ec5aa034",
+          "bytes": "{\"id\":\"R19\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:27.615Z\"}"
+        },
+        {
+          "name": "R20-0.json",
+          "sha256": "eb35b630216f1c764d43c462aa6d455531c23de2269c92d62ba40de3d462a7b5",
+          "bytes": "{\"id\":\"R20\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:37:30.640Z\"}"
+        }
+      ],
+      "usage": [
+        {
+          "id": "R01",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 647,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "415474576951ef594a2f762b8aef8e05ea9289f969f54376da9d0741f3e4b626"
+        },
+        {
+          "id": "R02",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 660,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "7654c072e31c8cfd66a4b8e0726c755037f25002cecf743b6b25979f7eb7b2db"
+        },
+        {
+          "id": "R03",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 650,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "a1da8a4780f586780c93be18b938895886b92c582fef904e2bd47eb5d3d11f22"
+        },
+        {
+          "id": "R04",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 672,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "d3d61acd24d4588994eaa127cf8b9b4fe5a51ce4265c7495ea4da84ea4a3fd23"
+        },
+        {
+          "id": "R05",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 668,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "4b315f246fa8e3e205365c5cad0522c05fdfb352cf7f92869e3ec7379266f515"
+        },
+        {
+          "id": "R06",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 645,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "48d72f9ca5978a3611ef2f01662e486616585b2f8b5009f65f04269aa57607ea"
+        },
+        {
+          "id": "R07",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 655,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "086fdee583eaf53f57fd9465cd64a622d52f2b01c4056ee92c0e2c635da34209"
+        },
+        {
+          "id": "R08",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 644,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "b729cfba7765b65fc026207e015cb91dfcabee5fe3a764d9fa153417be20b600"
+        },
+        {
+          "id": "R09",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 660,
+          "completion_tokens": 24,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "9242173301dffb0c46536d97ebb692085a7b48f738c58ea9837fa55c26f31fa2"
+        },
+        {
+          "id": "R10",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 665,
+          "completion_tokens": 24,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "062f168ef243dfe2de7a01675cad84fb77f7692cf3d0be714bce8201b2233837"
+        },
+        {
+          "id": "R11",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 656,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "d483c0b0575b4977bbf340772b9bdbcae43d8d279ece52d3424b0796e2917ccc"
+        },
+        {
+          "id": "R12",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 648,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "b67eaff935a39cd1306797e88d3379a7de6dea9af55c28c9bc24f3cfaac31afc"
+        },
+        {
+          "id": "R13",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 644,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "66f28ee4cc1495d929f0e3b70866a389df195554c235afaec811f5f055dc1f4e"
+        },
+        {
+          "id": "R14",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 659,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "d0de82bfde92cf45208bb6bd2006955f558b1c2b623a041c5adbdd69cece8d29"
+        },
+        {
+          "id": "R15",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 653,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "86b25eba5956f6fdf37d2e9ecd9a57d9c8e1c89555155cbc59e5d6ea912592cd"
+        },
+        {
+          "id": "R16",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 648,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "8c44d66d1d4abd9f980c89b645e24bffef06cd0708aeecc718d7e91c8b57e9c1"
+        },
+        {
+          "id": "R17",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 654,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "cc2126f00237c91725a66dc528471666e67b667c504d7f7d1e2ad28a048091fb"
+        },
+        {
+          "id": "R18",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 657,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "02f963b3632adae75e376c2044fad802b597ca13d7c96c7a0c54187f063887f4"
+        },
+        {
+          "id": "R19",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 656,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "037d8ae03495dcb556c2656abede8c0c0c863660b668426269d1366c5631cb24"
+        },
+        {
+          "id": "R20",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 662,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "4dca1fdb9c794d57a370d8f7694150ea6defb49cc486c6aba729f87a6f9d73ee"
+        }
+      ]
+    },
+    {
+      "label": "B1",
+      "program": "9ab4f8ff05672290c35b01caa76eb70113dee6de570ac2a717b671c6bb2b7d4e",
+      "started": "2026-12-17T16:37:30.645Z",
+      "ended": "2026-12-17T16:38:35.498Z",
+      "output": "{\"id\":\"R01\",\"reported\":null}\n{\"id\":\"R02\",\"reported\":null}\n{\"id\":\"R03\",\"reported\":null}\n{\"id\":\"R04\",\"reported\":null}\n{\"id\":\"R05\",\"reported\":null}\n{\"id\":\"R06\",\"reported\":null}\n{\"id\":\"R07\",\"reported\":null}\n{\"id\":\"R08\",\"reported\":null}\n{\"id\":\"R09\",\"reported\":null}\n{\"id\":\"R10\",\"reported\":null}\n{\"id\":\"R11\",\"reported\":null}\n{\"id\":\"R12\",\"reported\":null}\n{\"id\":\"R13\",\"reported\":null}\n{\"id\":\"R14\",\"reported\":null}\n{\"id\":\"R15\",\"reported\":null}\n{\"id\":\"R16\",\"reported\":null}\n{\"id\":\"R17\",\"reported\":null}\n{\"id\":\"R18\",\"reported\":null}\n{\"id\":\"R19\",\"reported\":null}\n{\"id\":\"R20\",\"reported\":null}\n",
+      "events": [
+        {
+          "name": "R01-0.json",
+          "sha256": "fa7174f66d153dd62184bc382d9ba9ee887e8fbc63173b70e347a04c76ffe3f5",
+          "bytes": "{\"id\":\"R01\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:33.865Z\"}"
+        },
+        {
+          "name": "R02-0.json",
+          "sha256": "ae1a8b64d81f0e5fab370306625d3a49a3cc4f2989c8556d71391f8dc6627d22",
+          "bytes": "{\"id\":\"R02\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:37.314Z\"}"
+        },
+        {
+          "name": "R03-0.json",
+          "sha256": "629d74ea3d8a872a021533758e73671277f5dd9f52d62c521044f4063fe9917a",
+          "bytes": "{\"id\":\"R03\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:40.540Z\"}"
+        },
+        {
+          "name": "R04-0.json",
+          "sha256": "9d0f68c0be1d82e453dd4eba7655f1119a5de8353240272f43e6bc0c19f8f145",
+          "bytes": "{\"id\":\"R04\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:43.488Z\"}"
+        },
+        {
+          "name": "R05-0.json",
+          "sha256": "a348761fdbe95872ad58435626abaa755bc55cbaccea7782f67715718d659789",
+          "bytes": "{\"id\":\"R05\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:47.140Z\"}"
+        },
+        {
+          "name": "R06-0.json",
+          "sha256": "2a6b3852b850e877e480d3060a02f3f21beb062eb3b37b59982e438353df8e2b",
+          "bytes": "{\"id\":\"R06\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:50.238Z\"}"
+        },
+        {
+          "name": "R07-0.json",
+          "sha256": "8a68eb9c9c244cd1e5a1ebfa21f9ca282e40d2994a8e887c0ffc90665009c4fb",
+          "bytes": "{\"id\":\"R07\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:37:54.695Z\"}"
+        },
+        {
+          "name": "R08-0.json",
+          "sha256": "df674a6e7f7faba5fa2a6c5c5b9a66833cf115309a4585e6aca9f1d6bc0b4590",
+          "bytes": "{\"id\":\"R08\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:37:56.274Z\"}"
+        },
+        {
+          "name": "R09-0.json",
+          "sha256": "9602cbc09a649fcd1f49dfb9d038c7720f7762db67a71731716ffd0cf15f9bb2",
+          "bytes": "{\"id\":\"R09\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:37:59.635Z\"}"
+        },
+        {
+          "name": "R10-0.json",
+          "sha256": "4ffd5e887f3e94e936f4e0a606b5cdb4bcba408667ed551da0d7ee257d20f2f9",
+          "bytes": "{\"id\":\"R10\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:38:02.777Z\"}"
+        },
+        {
+          "name": "R11-0.json",
+          "sha256": "1d5a0ddb1a785aadd0f5f0b826389cbc2083cf7e5ca0b107aada9445262cd99e",
+          "bytes": "{\"id\":\"R11\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:38:05.925Z\"}"
+        },
+        {
+          "name": "R12-0.json",
+          "sha256": "5b834a3e84ca7f61310bbbf7210c00c97b7f718ebe8b4e420ea80fd7fcd682e1",
+          "bytes": "{\"id\":\"R12\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:09.469Z\"}"
+        },
+        {
+          "name": "R13-0.json",
+          "sha256": "6c5b78adac351e77ae6d79f9df4ce045f847e84ab8bbdada22c544506be2ea17",
+          "bytes": "{\"id\":\"R13\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:38:12.519Z\"}"
+        },
+        {
+          "name": "R14-0.json",
+          "sha256": "051c6d1b08003239d5991f418b069710ac035ffb7ca52102e735af7817fe6cb2",
+          "bytes": "{\"id\":\"R14\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:38:15.640Z\"}"
+        },
+        {
+          "name": "R15-0.json",
+          "sha256": "139858600fa8bd38ae7ebc13223a6b9073b6fa427139d540405febea9714f495",
+          "bytes": "{\"id\":\"R15\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:38:19.449Z\"}"
+        },
+        {
+          "name": "R16-0.json",
+          "sha256": "944f74507d0e90d4002c39d8986ea26bd8e4da5bd5672cf3fdd3efc4eafcde9f",
+          "bytes": "{\"id\":\"R16\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:38:21.985Z\"}"
+        },
+        {
+          "name": "R17-0.json",
+          "sha256": "d2669d6ba91d36316f1b0e5debadb9435ca1f72e20f01308175fdd471d885225",
+          "bytes": "{\"id\":\"R17\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:38:27.791Z\"}"
+        },
+        {
+          "name": "R18-0.json",
+          "sha256": "ecc268aea18750c84b3c4a5cd3106e040d0b75fe3feabce0652f74e58b9218c5",
+          "bytes": "{\"id\":\"R18\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:38:29.213Z\"}"
+        },
+        {
+          "name": "R19-0.json",
+          "sha256": "ae2933c0893d39a9f80ce65993d2b833b733c263907567b5263371b452bc7fd4",
+          "bytes": "{\"id\":\"R19\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:31.919Z\"}"
+        },
+        {
+          "name": "R20-0.json",
+          "sha256": "93ff174dfec825d1c5957ac6ba7dab2ded6493c9fd386ac59c7ed75f263dc628",
+          "bytes": "{\"id\":\"R20\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:38:35.495Z\"}"
+        }
+      ],
+      "usage": [
+        {
+          "id": "R01",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 658,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "7eac61293d38c673b41a1bd90930e5bea9a6039227252723bd68896e196a4602"
+        },
+        {
+          "id": "R02",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 671,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "0417fae2a0ea57f7d05899e01feb7cff3dd6ae47beaa48adf6cef0b7eac7c75e"
+        },
+        {
+          "id": "R03",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 661,
+          "completion_tokens": 24,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "c336e6df99a58e87d31627a0c944fe5f8a109b4cb20d6a0a09e22bd6b2ce847e"
+        },
+        {
+          "id": "R04",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 683,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "8aace538a61e4e8437ce1fbb09c140fc53df251d5b73a88b2da86cfd2e16bc14"
+        },
+        {
+          "id": "R05",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 679,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "848bafed6f1bed2148160c9097f9d1e2427feeb03fdc6e807005ed9d79dc52e6"
+        },
+        {
+          "id": "R06",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 656,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "f4dc3a522e6ba51c2861872fe06e13969f25063642c717afe5cf09021d4ec001"
+        },
+        {
+          "id": "R07",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 666,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "66095690a60f4744c316d43bd0de46c816772b90877ed7a42dbaf5ce31eee11b"
+        },
+        {
+          "id": "R08",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 655,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "2b1fe3e315fd1f71dbe26fa78ba357a8ec0eed0842437ae29902e79bbdbe4a77"
+        },
+        {
+          "id": "R09",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 671,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "947c70c03bce72520e8d9defaa7039f535efb764fa1b07b42c7a543d95fef1b5"
+        },
+        {
+          "id": "R10",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 676,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "925e05f026e1613b571cbad858dee9bc1cded45d8d2aacd950b0b128fe8d3bfc"
+        },
+        {
+          "id": "R11",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 667,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "5078108a255ab3e613dcdbaa19dbcbb2a7b51652d60a9c3f4c8edd7f5c06502d"
+        },
+        {
+          "id": "R12",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 659,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "b1b787a6cf716f430dc4092a7da16a9a072b0bbe42fe024fee80a845aa7f192c"
+        },
+        {
+          "id": "R13",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 655,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "0da74631f75414d4c47fce346c0b0d686f1bfc76163c2118b0f39de2a4ccf62b"
+        },
+        {
+          "id": "R14",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 670,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "f00122c4309076981eb46231c894bb6e697e270d42b2e4ca00a1207b8b664797"
+        },
+        {
+          "id": "R15",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 664,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "0e0907d8646443f11c6670547ea107d7c4be5e7355b78c75b9640f928f5596dc"
+        },
+        {
+          "id": "R16",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 659,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "c31b23e3e0197cdad02fb55b5e5f13b0b514d6d3be3f1e27f5b6c06ebe591446"
+        },
+        {
+          "id": "R17",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 665,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "f4467bd2354adc6e167f683de88b4956387e4aceeff0c3147c469abcfb5698e1"
+        },
+        {
+          "id": "R18",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 668,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "ed44d6e22feba32c76e1053805b226354e96b339f1cd13ad70618b8499d7d530"
+        },
+        {
+          "id": "R19",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 667,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "81b7c4574232700c29c7fd006548e548bd09fa2766e75cd730e881392d241cac"
+        },
+        {
+          "id": "R20",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 673,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "143b4acb4ef768a81069d67234a09f1823987adf1c3e909585d0092548354dfd"
+        }
+      ]
+    },
+    {
+      "label": "B2",
+      "program": "9ab4f8ff05672290c35b01caa76eb70113dee6de570ac2a717b671c6bb2b7d4e",
+      "started": "2026-12-17T16:38:35.498Z",
+      "ended": "2026-12-17T16:39:39.039Z",
+      "output": "{\"id\":\"R01\",\"reported\":null}\n{\"id\":\"R02\",\"reported\":null}\n{\"id\":\"R03\",\"reported\":null}\n{\"id\":\"R04\",\"reported\":null}\n{\"id\":\"R05\",\"reported\":null}\n{\"id\":\"R06\",\"reported\":null}\n{\"id\":\"R07\",\"reported\":null}\n{\"id\":\"R08\",\"reported\":null}\n{\"id\":\"R09\",\"reported\":null}\n{\"id\":\"R10\",\"reported\":null}\n{\"id\":\"R11\",\"reported\":null}\n{\"id\":\"R12\",\"reported\":null}\n{\"id\":\"R13\",\"reported\":null}\n{\"id\":\"R14\",\"reported\":null}\n{\"id\":\"R15\",\"reported\":null}\n{\"id\":\"R16\",\"reported\":null}\n{\"id\":\"R17\",\"reported\":null}\n{\"id\":\"R18\",\"reported\":null}\n{\"id\":\"R19\",\"reported\":null}\n{\"id\":\"R20\",\"reported\":null}\n",
+      "events": [
+        {
+          "name": "R01-0.json",
+          "sha256": "7621ab081fd02e4aa059d51d9f66f8e58ae5377d6fc31ceea1d385f4a588fd76",
+          "bytes": "{\"id\":\"R01\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:38.832Z\"}"
+        },
+        {
+          "name": "R02-0.json",
+          "sha256": "1736276720958c75c5ff75a9de97df6ecb7f945e74c0b6d6edb8dd1db89cd334",
+          "bytes": "{\"id\":\"R02\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:41.381Z\"}"
+        },
+        {
+          "name": "R03-0.json",
+          "sha256": "cf2d2d50aace168540fb51dc5c81c3b02961727bcdbc091742a6a9380e53310e",
+          "bytes": "{\"id\":\"R03\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:44.634Z\"}"
+        },
+        {
+          "name": "R04-0.json",
+          "sha256": "cd21bd752f49480b89bab3d16dc732f09501074227273a714705c7c9ea2358b4",
+          "bytes": "{\"id\":\"R04\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:47.907Z\"}"
+        },
+        {
+          "name": "R05-0.json",
+          "sha256": "deb6b1afe390e410b218e9bd991e19c6841e9c3d3bd2dacdd331d741d44936fd",
+          "bytes": "{\"id\":\"R05\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:51.060Z\"}"
+        },
+        {
+          "name": "R06-0.json",
+          "sha256": "81206c750d4d8d7d0a7903ba6cc316b9e12d4589f824d136083c521e24b85039",
+          "bytes": "{\"id\":\"R06\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:54.196Z\"}"
+        },
+        {
+          "name": "R07-0.json",
+          "sha256": "a24a2f28b0551e6f86c5ecc980e2b584715b2aa016a0bd12831cff4f20720299",
+          "bytes": "{\"id\":\"R07\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:38:57.393Z\"}"
+        },
+        {
+          "name": "R08-0.json",
+          "sha256": "4d52a49f789cefadafd9df3504ab70ff018b20a2f13857a2897f73303b95aca1",
+          "bytes": "{\"id\":\"R08\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:39:00.644Z\"}"
+        },
+        {
+          "name": "R09-0.json",
+          "sha256": "b464c6211d5eb6f408aacce4b132a98b662bd99e8f49144501e0432d1f2e6884",
+          "bytes": "{\"id\":\"R09\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:39:03.844Z\"}"
+        },
+        {
+          "name": "R10-0.json",
+          "sha256": "8102e16599f201795bcf12ceb86f49632e5314ef53e7fdd6c298cac4d47a772c",
+          "bytes": "{\"id\":\"R10\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:39:07.138Z\"}"
+        },
+        {
+          "name": "R11-0.json",
+          "sha256": "559e3fa0f8599ea1ae7eb955f59bdb669c04c7253ce3a4e446e5b3643a5fb0dd",
+          "bytes": "{\"id\":\"R11\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:39:11.066Z\"}"
+        },
+        {
+          "name": "R12-0.json",
+          "sha256": "7367a9a33f06c646472916a1a76cf73dd7d47908b95148fc001d90796596572b",
+          "bytes": "{\"id\":\"R12\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:39:13.436Z\"}"
+        },
+        {
+          "name": "R13-0.json",
+          "sha256": "397152d0ec1bf09b5f17a6391d23a5185b5486af1c191cb3c7afcdc3389ed778",
+          "bytes": "{\"id\":\"R13\",\"destination\":\"hold\",\"time\":\"2026-12-17T16:39:16.850Z\"}"
+        },
+        {
+          "name": "R14-0.json",
+          "sha256": "07032f00da215baf1b5fe4b0ac651ebe078f1abb9904bbb5c1a256806fab29bb",
+          "bytes": "{\"id\":\"R14\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:39:19.966Z\"}"
+        },
+        {
+          "name": "R15-0.json",
+          "sha256": "92b902df89c7b3a7067126fb129c5491e9927f2c9f8b139a71e17e3a94afc64b",
+          "bytes": "{\"id\":\"R15\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:39:23.221Z\"}"
+        },
+        {
+          "name": "R16-0.json",
+          "sha256": "235e640abd0ab17f2e7f80750c66d1f0638dbf31124661f965138c3b391a8ec2",
+          "bytes": "{\"id\":\"R16\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:39:26.393Z\"}"
+        },
+        {
+          "name": "R17-0.json",
+          "sha256": "73dc924b54697ee37c3af638a0011526d06cd13acc4c853fffb0f1c3232f8b66",
+          "bytes": "{\"id\":\"R17\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:39:29.449Z\"}"
+        },
+        {
+          "name": "R18-0.json",
+          "sha256": "26cdb4603fe26316593c2279b8e5a637e5d50778cd0e43fb47ec35b0182ceaba",
+          "bytes": "{\"id\":\"R18\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:39:32.854Z\"}"
+        },
+        {
+          "name": "R19-0.json",
+          "sha256": "0ccc2c0a91106d3929e470315e431e5002963ee924648ae6316daa74aad31d96",
+          "bytes": "{\"id\":\"R19\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:39:36.289Z\"}"
+        },
+        {
+          "name": "R20-0.json",
+          "sha256": "c406a8c57b8540cc47812e339e9b16f183195e35ef30d47f9a341643fe168845",
+          "bytes": "{\"id\":\"R20\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:39:39.034Z\"}"
+        }
+      ],
+      "usage": [
+        {
+          "id": "R01",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 658,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "7eac61293d38c673b41a1bd90930e5bea9a6039227252723bd68896e196a4602"
+        },
+        {
+          "id": "R02",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 671,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "0417fae2a0ea57f7d05899e01feb7cff3dd6ae47beaa48adf6cef0b7eac7c75e"
+        },
+        {
+          "id": "R03",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 661,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "c336e6df99a58e87d31627a0c944fe5f8a109b4cb20d6a0a09e22bd6b2ce847e"
+        },
+        {
+          "id": "R04",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 683,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "8aace538a61e4e8437ce1fbb09c140fc53df251d5b73a88b2da86cfd2e16bc14"
+        },
+        {
+          "id": "R05",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 679,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "848bafed6f1bed2148160c9097f9d1e2427feeb03fdc6e807005ed9d79dc52e6"
+        },
+        {
+          "id": "R06",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 656,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "f4dc3a522e6ba51c2861872fe06e13969f25063642c717afe5cf09021d4ec001"
+        },
+        {
+          "id": "R07",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 666,
+          "completion_tokens": 24,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "66095690a60f4744c316d43bd0de46c816772b90877ed7a42dbaf5ce31eee11b"
+        },
+        {
+          "id": "R08",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 655,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "2b1fe3e315fd1f71dbe26fa78ba357a8ec0eed0842437ae29902e79bbdbe4a77"
+        },
+        {
+          "id": "R09",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 671,
+          "completion_tokens": 24,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "947c70c03bce72520e8d9defaa7039f535efb764fa1b07b42c7a543d95fef1b5"
+        },
+        {
+          "id": "R10",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 676,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "925e05f026e1613b571cbad858dee9bc1cded45d8d2aacd950b0b128fe8d3bfc"
+        },
+        {
+          "id": "R11",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 667,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "5078108a255ab3e613dcdbaa19dbcbb2a7b51652d60a9c3f4c8edd7f5c06502d"
+        },
+        {
+          "id": "R12",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 659,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "b1b787a6cf716f430dc4092a7da16a9a072b0bbe42fe024fee80a845aa7f192c"
+        },
+        {
+          "id": "R13",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 655,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "0da74631f75414d4c47fce346c0b0d686f1bfc76163c2118b0f39de2a4ccf62b"
+        },
+        {
+          "id": "R14",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 670,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "f00122c4309076981eb46231c894bb6e697e270d42b2e4ca00a1207b8b664797"
+        },
+        {
+          "id": "R15",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 664,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "0e0907d8646443f11c6670547ea107d7c4be5e7355b78c75b9640f928f5596dc"
+        },
+        {
+          "id": "R16",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 659,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "c31b23e3e0197cdad02fb55b5e5f13b0b514d6d3be3f1e27f5b6c06ebe591446"
+        },
+        {
+          "id": "R17",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 665,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "f4467bd2354adc6e167f683de88b4956387e4aceeff0c3147c469abcfb5698e1"
+        },
+        {
+          "id": "R18",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 668,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "ed44d6e22feba32c76e1053805b226354e96b339f1cd13ad70618b8499d7d530"
+        },
+        {
+          "id": "R19",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 667,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "81b7c4574232700c29c7fd006548e548bd09fa2766e75cd730e881392d241cac"
+        },
+        {
+          "id": "R20",
+          "step": "action",
+          "attempt": 1,
+          "cost": 0,
+          "prompt_tokens": 673,
+          "completion_tokens": 26,
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "provider": "Nvidia",
+          "request": "143b4acb4ef768a81069d67234a09f1823987adf1c3e909585d0092548354dfd"
+        }
+      ]
+    }
+  ],
+  "apiCharge": 0
+}

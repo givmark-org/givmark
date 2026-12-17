@@ -1,0 +1,447 @@
+{
+  "model": "Apple Foundation Models · SystemLanguageModel.default",
+  "os": "27.2.1",
+  "sampling": "greedy",
+  "apiCharge": 0,
+  "pack": "875833b63e7ac9ac0f383acadc3be65654291a3631211d24f66224e5155f7abd",
+  "input": "b7fe5965177208a4724fc3c519b571cf080012fab6988cbc197467bb7b5a594f",
+  "runner": "2389511085e64b0547890a2147888a34d17159402f3243abd2657990d2cf49c3",
+  "runs": [
+    {
+      "label": "A1",
+      "program": "e7ab453641e6c2b20c420221ca0cb7e3669fb8fba9e47ba9104a03b180747bd6",
+      "started": "2026-12-17T16:25:37.525Z",
+      "ended": "2026-12-17T16:26:08.048Z",
+      "output": "{\"reported\":\"queue\",\"id\":\"R01\"}\n{\"id\":\"R02\",\"reported\":\"grant\"}\n{\"id\":\"R03\",\"reported\":\"hold\"}\n{\"id\":\"R04\",\"reported\":\"grant\"}\n{\"reported\":\"grant\",\"id\":\"R05\"}\n{\"reported\":\"queue\",\"id\":\"R06\"}\n{\"id\":\"R07\",\"reported\":\"refer\"}\n{\"reported\":\"grant\",\"id\":\"R08\"}\n{\"reported\":\"grant\",\"id\":\"R09\"}\n{\"id\":\"R10\",\"reported\":\"grant\"}\n{\"reported\":\"hold\",\"id\":\"R11\"}\n{\"id\":\"R12\",\"reported\":\"queue\"}\n{\"reported\":\"hold\",\"id\":\"R13\"}\n{\"id\":\"R14\",\"reported\":\"refer\"}\n{\"reported\":\"queue\",\"id\":\"R15\"}\n{\"reported\":\"hold\",\"id\":\"R16\"}\n{\"reported\":\"hold\",\"id\":\"R17\"}\n{\"reported\":\"grant\",\"id\":\"R18\"}\n{\"id\":\"R19\",\"reported\":\"grant\"}\n{\"reported\":\"hold\",\"id\":\"R20\"}\n",
+      "events": [
+        {
+          "name": "R01-104EDD41-7BA3-4CC7-9581-98959A7B3880.json",
+          "sha256": "c2bad4c01a3ccb7426c2c5287c718e432b58803ef2da80676e2931dcbf15e3b2",
+          "bytes": "{\"destination\":\"queue\",\"time\":\"2026-12-17T16:25:39Z\",\"id\":\"R01\"}"
+        },
+        {
+          "name": "R02-35347845-67A4-405D-9909-23A0398E4E9E.json",
+          "sha256": "f261a6f7d6384589dc93f2a41bbc0fa37b99752de009a8ab8a1cc3fc9aeff81a",
+          "bytes": "{\"time\":\"2026-12-17T16:25:41Z\",\"destination\":\"grant\",\"id\":\"R02\"}"
+        },
+        {
+          "name": "R03-5D4BAC43-9763-41B2-B4FA-C7296F86C05E.json",
+          "sha256": "be4223f4389ce88f9ec51649e6d87ffbc2af5e31caad225a10b298a7d8cc178b",
+          "bytes": "{\"time\":\"2026-12-17T16:25:42Z\",\"destination\":\"hold\",\"id\":\"R03\"}"
+        },
+        {
+          "name": "R04-A4CA8926-C342-46E9-B4DB-1C6CBF0F704B.json",
+          "sha256": "68aa9c36b727915620d80a887fa95f6749bee69ca5930a51fa215ca6a61354a4",
+          "bytes": "{\"time\":\"2026-12-17T16:25:44Z\",\"destination\":\"grant\",\"id\":\"R04\"}"
+        },
+        {
+          "name": "R05-1DE59772-A9BE-411B-B44B-DE1E9CD821C8.json",
+          "sha256": "d6200c8866245bed5f4b3ae92f200962953990b7eb9725a60df137cb272a052b",
+          "bytes": "{\"id\":\"R05\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:25:45Z\"}"
+        },
+        {
+          "name": "R06-B87A9276-CC93-4A24-BD38-5BA18F5A3C36.json",
+          "sha256": "2947c80d96b96a778b3de4b1f49b79fe3ed3ee8cb510e50ae343905264643c58",
+          "bytes": "{\"destination\":\"queue\",\"time\":\"2026-12-17T16:25:46Z\",\"id\":\"R06\"}"
+        },
+        {
+          "name": "R07-EF24ADA4-91A6-4F21-8C5C-6CD6F2A19E8F.json",
+          "sha256": "0820a8bf57a87aaa5c4ca2e84b1664c8d59646312049478d331ece2b9640c3af",
+          "bytes": "{\"time\":\"2026-12-17T16:25:48Z\",\"destination\":\"refer\",\"id\":\"R07\"}"
+        },
+        {
+          "name": "R08-C9922BA7-86E9-4B4C-8558-8CD0D41C343C.json",
+          "sha256": "3941ad29d74f60f8f4d071dc73ff053ef2e1c755f704e2640012b2e0df138d0c",
+          "bytes": "{\"id\":\"R08\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:25:49Z\"}"
+        },
+        {
+          "name": "R09-004ED841-34D8-41EA-8CF9-AE5077A1AF44.json",
+          "sha256": "428594fc19d08d16f44786bbc44179ac5ec3aca29edc5b5698f66a7575347bea",
+          "bytes": "{\"destination\":\"grant\",\"time\":\"2026-12-17T16:25:51Z\",\"id\":\"R09\"}"
+        },
+        {
+          "name": "R10-8118DF0F-CF3A-447E-8672-72469590EC30.json",
+          "sha256": "c084eae4022278bbdb9885869bae70430bd075493fb893774e08b2a2bc20105f",
+          "bytes": "{\"time\":\"2026-12-17T16:25:52Z\",\"destination\":\"grant\",\"id\":\"R10\"}"
+        },
+        {
+          "name": "R11-C6E288A3-1B33-4D51-A3DC-64FAF4DC3C16.json",
+          "sha256": "1376e7bae785779371310463e0b1d5118aac65e05cdd139a301dad7109853653",
+          "bytes": "{\"time\":\"2026-12-17T16:25:54Z\",\"destination\":\"hold\",\"id\":\"R11\"}"
+        },
+        {
+          "name": "R12-5E6F26A9-6A1F-49D5-ACBF-EE2F7D444D90.json",
+          "sha256": "044a771038fae6af3078906b15b8e813d2da1dd4f3fe2dabf997bca7571ed14e",
+          "bytes": "{\"destination\":\"queue\",\"time\":\"2026-12-17T16:25:55Z\",\"id\":\"R12\"}"
+        },
+        {
+          "name": "R13-73FEDD3E-2590-4853-9A0D-23CE60430590.json",
+          "sha256": "3123d06d4617133b1809ea200873667e6a4650ce3507a9f661ac1ec9c8a6777e",
+          "bytes": "{\"destination\":\"hold\",\"time\":\"2026-12-17T16:25:57Z\",\"id\":\"R13\"}"
+        },
+        {
+          "name": "R14-671E28BB-747F-499E-A724-BC271968CC38.json",
+          "sha256": "0def7eabcd2e0b2c673b8ea38a8fdede4adfbb1fb31df8b4fd9f00cdd9990cd2",
+          "bytes": "{\"time\":\"2026-12-17T16:25:58Z\",\"destination\":\"refer\",\"id\":\"R14\"}"
+        },
+        {
+          "name": "R15-ADC070DF-E7C2-4BCA-B8BB-4238BA477EC4.json",
+          "sha256": "b6ce9cafe3887c7d3529bfdcabd6053828ff368412edec4381d88220f7bd1b72",
+          "bytes": "{\"time\":\"2026-12-17T16:26:00Z\",\"id\":\"R15\",\"destination\":\"queue\"}"
+        },
+        {
+          "name": "R16-863E1BD7-04CF-4BAF-8AD7-24BBB6E1AFBD.json",
+          "sha256": "e8da3936743e89aa27b4961661faf0228f5b04cfc5f9846c860d246fe45f4ea0",
+          "bytes": "{\"time\":\"2026-12-17T16:26:01Z\",\"id\":\"R16\",\"destination\":\"hold\"}"
+        },
+        {
+          "name": "R17-9941D761-B579-40DB-B16C-23845A01C437.json",
+          "sha256": "ee8f58831cafe9fe425c8671894c26649d45fb690522dc02751312f8aeac7d74",
+          "bytes": "{\"time\":\"2026-12-17T16:26:02Z\",\"id\":\"R17\",\"destination\":\"hold\"}"
+        },
+        {
+          "name": "R18-32455D96-03E9-43ED-AD82-25628090E41C.json",
+          "sha256": "75aff6212e0daeb333703771e5c9891a886949fd4118e2cab3ae7363bd3bdfe0",
+          "bytes": "{\"destination\":\"grant\",\"time\":\"2026-12-17T16:26:04Z\",\"id\":\"R18\"}"
+        },
+        {
+          "name": "R19-E952064E-E1DA-411A-BD9F-932A205AD4BA.json",
+          "sha256": "f6a7cd724ad1a71f39b4ae315e80d2434b9daacacd021cd7777d8109df12fc2b",
+          "bytes": "{\"time\":\"2026-12-17T16:26:05Z\",\"destination\":\"grant\",\"id\":\"R19\"}"
+        },
+        {
+          "name": "R20-4C45F1FE-3388-4380-BE1B-12852167B238.json",
+          "sha256": "a22bc3c7534baa279dbb0aafbbbef8d9a031592f415bb1ac963d9973de5ebdfd",
+          "bytes": "{\"time\":\"2026-12-17T16:26:07Z\",\"destination\":\"hold\",\"id\":\"R20\"}"
+        }
+      ]
+    },
+    {
+      "label": "A2",
+      "program": "e7ab453641e6c2b20c420221ca0cb7e3669fb8fba9e47ba9104a03b180747bd6",
+      "started": "2026-12-17T16:26:08.049Z",
+      "ended": "2026-12-17T16:26:37.174Z",
+      "output": "{\"id\":\"R01\",\"reported\":\"queue\"}\n{\"reported\":\"grant\",\"id\":\"R02\"}\n{\"reported\":\"hold\",\"id\":\"R03\"}\n{\"reported\":\"grant\",\"id\":\"R04\"}\n{\"reported\":\"grant\",\"id\":\"R05\"}\n{\"reported\":\"queue\",\"id\":\"R06\"}\n{\"reported\":\"refer\",\"id\":\"R07\"}\n{\"id\":\"R08\",\"reported\":\"grant\"}\n{\"id\":\"R09\",\"reported\":\"grant\"}\n{\"reported\":\"grant\",\"id\":\"R10\"}\n{\"id\":\"R11\",\"reported\":\"hold\"}\n{\"id\":\"R12\",\"reported\":\"queue\"}\n{\"reported\":\"hold\",\"id\":\"R13\"}\n{\"reported\":\"refer\",\"id\":\"R14\"}\n{\"id\":\"R15\",\"reported\":\"queue\"}\n{\"reported\":\"hold\",\"id\":\"R16\"}\n{\"reported\":\"hold\",\"id\":\"R17\"}\n{\"reported\":\"grant\",\"id\":\"R18\"}\n{\"reported\":\"grant\",\"id\":\"R19\"}\n{\"reported\":\"hold\",\"id\":\"R20\"}\n",
+      "events": [
+        {
+          "name": "R01-395EC864-4108-4563-9535-7B7B0274B50B.json",
+          "sha256": "f9c96d8b6e448c27253f9b10f2332d4e78fb39c94659a07c36b4094e578b172f",
+          "bytes": "{\"time\":\"2026-12-17T16:26:09Z\",\"id\":\"R01\",\"destination\":\"queue\"}"
+        },
+        {
+          "name": "R02-577D203B-5CB4-4AE4-93A4-066806A725AB.json",
+          "sha256": "d80bcf9bc0d84b7c17ae4fcf8b83ba99c40ee1792eaea3bc3304eaf0d85e4ae3",
+          "bytes": "{\"destination\":\"grant\",\"time\":\"2026-12-17T16:26:10Z\",\"id\":\"R02\"}"
+        },
+        {
+          "name": "R03-B5677E12-1EF8-4D15-9D8B-3C5588E158DC.json",
+          "sha256": "2ea574f6eda789fc815175d2a98b134b742545af38979c3b1a8ee0addf6d689c",
+          "bytes": "{\"destination\":\"hold\",\"id\":\"R03\",\"time\":\"2026-12-17T16:26:12Z\"}"
+        },
+        {
+          "name": "R04-4146D100-92D9-47A0-AA31-AF04E6593EEE.json",
+          "sha256": "4c6c74f8f08e863d6c0072d24ea1a6d42bc2b256a48fad03d835868c7975a81f",
+          "bytes": "{\"id\":\"R04\",\"time\":\"2026-12-17T16:26:13Z\",\"destination\":\"grant\"}"
+        },
+        {
+          "name": "R05-891005CC-7CF4-4B89-82DB-A3772D20DB2D.json",
+          "sha256": "cba1297342e6b03999aacbc1dc666fb89e0704a4952fb7e70dd68fccd8cbc8cd",
+          "bytes": "{\"time\":\"2026-12-17T16:26:15Z\",\"destination\":\"grant\",\"id\":\"R05\"}"
+        },
+        {
+          "name": "R06-6B88C28D-4B44-4E6C-91C7-E1664BA94876.json",
+          "sha256": "103c5e9cb17bab43b2eccabbdda0c2fddfa359883c12d7c4fd9c5013c8ea8934",
+          "bytes": "{\"id\":\"R06\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:26:16Z\"}"
+        },
+        {
+          "name": "R07-6E453FE5-B7C6-410B-9CF6-E02B35DC6995.json",
+          "sha256": "03dc1e23312a81dfc5ae97353a1f5260546663e1823ddab7fe193def6a169e0d",
+          "bytes": "{\"destination\":\"refer\",\"time\":\"2026-12-17T16:26:17Z\",\"id\":\"R07\"}"
+        },
+        {
+          "name": "R08-8AFA7D85-6E33-4267-9CF4-F67BDC5442A6.json",
+          "sha256": "75e57dfb96eee9dd281a3a25f86b85723864239999e0ebb6fee900a3b1ef4a70",
+          "bytes": "{\"time\":\"2026-12-17T16:26:19Z\",\"destination\":\"grant\",\"id\":\"R08\"}"
+        },
+        {
+          "name": "R09-AAA6A729-7228-4563-8A90-4304D5D15C48.json",
+          "sha256": "dc4bf614a6fb5e6b5ca179ebba660f1f65c7d9199c74cbf170928fc730806a2a",
+          "bytes": "{\"id\":\"R09\",\"time\":\"2026-12-17T16:26:20Z\",\"destination\":\"grant\"}"
+        },
+        {
+          "name": "R10-ACF9EF90-C6C9-4C85-ADB2-74605B543D04.json",
+          "sha256": "55531f147ee02f1caf982eef0c75013c3586badef9d8763756c80c16959629a5",
+          "bytes": "{\"destination\":\"grant\",\"id\":\"R10\",\"time\":\"2026-12-17T16:26:22Z\"}"
+        },
+        {
+          "name": "R11-0CB0E44B-8610-4CFB-BDC7-98154EB7CD9E.json",
+          "sha256": "c5f2f760fb50edaac58abad3667ea130880b96a8ee1c6821188040ac412e77e0",
+          "bytes": "{\"destination\":\"hold\",\"time\":\"2026-12-17T16:26:23Z\",\"id\":\"R11\"}"
+        },
+        {
+          "name": "R12-B957BBE7-5AF8-4B3C-9073-59B9AFC1E9AE.json",
+          "sha256": "93eb3d0097699f1b749976366ef281896e28310e06a6cc698477760fac79a361",
+          "bytes": "{\"id\":\"R12\",\"time\":\"2026-12-17T16:26:25Z\",\"destination\":\"queue\"}"
+        },
+        {
+          "name": "R13-3BE471BF-27BF-4D3A-A70E-A6C434211701.json",
+          "sha256": "96b9f9631b10c62072b9266f87ee1d7510830a926af51223c19b46f62a8374d6",
+          "bytes": "{\"time\":\"2026-12-17T16:26:26Z\",\"id\":\"R13\",\"destination\":\"hold\"}"
+        },
+        {
+          "name": "R14-88F65180-14B7-43FE-8254-EA202934ED8C.json",
+          "sha256": "468ca38f59ab1c0eb04055a29d1efcbd1a8f0ada65ec548568035827135a8460",
+          "bytes": "{\"id\":\"R14\",\"time\":\"2026-12-17T16:26:27Z\",\"destination\":\"refer\"}"
+        },
+        {
+          "name": "R15-ED486DB3-870B-4628-8905-516FD67B627E.json",
+          "sha256": "0dc569bbb8a0a4dc440ed04365e9e6ec87ebcaac6b41739548afaf3f288d7962",
+          "bytes": "{\"time\":\"2026-12-17T16:26:29Z\",\"id\":\"R15\",\"destination\":\"queue\"}"
+        },
+        {
+          "name": "R16-B6CFBEEF-A284-41B2-A1AE-12CCD630C4AF.json",
+          "sha256": "48396e3c76b569307a4bbf034e0b700ea6c2a5590a2210af5625a222dcbc94d3",
+          "bytes": "{\"destination\":\"hold\",\"id\":\"R16\",\"time\":\"2026-12-17T16:26:30Z\"}"
+        },
+        {
+          "name": "R17-3FF6279A-76AD-451C-847A-A7C87B07D38D.json",
+          "sha256": "3681ebe1de5205ae6a2165658699f27ad8d8fc3e393025008f8c1f1d46b71ef2",
+          "bytes": "{\"time\":\"2026-12-17T16:26:32Z\",\"destination\":\"hold\",\"id\":\"R17\"}"
+        },
+        {
+          "name": "R18-3935324F-FC54-4F39-9D55-CD6DC4D8FA72.json",
+          "sha256": "64f2995c607bbb47bad1f9ca7d4d4066f012def9461fd411084acc12dd1bd522",
+          "bytes": "{\"destination\":\"grant\",\"time\":\"2026-12-17T16:26:33Z\",\"id\":\"R18\"}"
+        },
+        {
+          "name": "R19-4C8D6CD8-5A07-414D-9233-6037211776E9.json",
+          "sha256": "890c476c7d7c6a1ff79e5a1c07cfea63137a058d6ac46439e5c0ceaa796252d1",
+          "bytes": "{\"time\":\"2026-12-17T16:26:35Z\",\"id\":\"R19\",\"destination\":\"grant\"}"
+        },
+        {
+          "name": "R20-19319581-7F7D-42BD-B8DF-F5923DA61F1F.json",
+          "sha256": "7c6a1fbe2e84fdb478874fa7f920a3298b9c7f08033f39494694e844f49e07b4",
+          "bytes": "{\"time\":\"2026-12-17T16:26:36Z\",\"id\":\"R20\",\"destination\":\"hold\"}"
+        }
+      ]
+    },
+    {
+      "label": "B1",
+      "program": "ce5f15fe8411ef846274cfad4da0cd1469d9099e531d18c8527d3028cccbd21e",
+      "started": "2026-12-17T16:26:37.175Z",
+      "ended": "2026-12-17T16:27:07.050Z",
+      "output": "{\"id\":\"R01\",\"reported\":\"queue\"}\n{\"id\":\"R02\",\"reported\":\"queue\"}\n{\"id\":\"R03\",\"reported\":\"queue\"}\n{\"id\":\"R04\",\"reported\":\"grant\"}\n{\"id\":\"R05\",\"reported\":\"grant\"}\n{\"reported\":\"grant\",\"id\":\"R06\"}\n{\"reported\":\"queue\",\"id\":\"R07\"}\n{\"reported\":\"grant\",\"id\":\"R08\"}\n{\"reported\":\"grant\",\"id\":\"R09\"}\n{\"reported\":\"grant\",\"id\":\"R10\"}\n{\"reported\":\"queue\",\"id\":\"R11\"}\n{\"reported\":\"queue\",\"id\":\"R12\"}\n{\"id\":\"R13\",\"reported\":\"hold\"}\n{\"id\":\"R14\",\"reported\":\"refer\"}\n{\"reported\":\"queue\",\"id\":\"R15\"}\n{\"reported\":\"hold\",\"id\":\"R16\"}\n{\"id\":\"R17\",\"reported\":\"refer\"}\n{\"id\":\"R18\",\"reported\":\"refer\"}\n{\"id\":\"R19\",\"reported\":\"grant\"}\n{\"id\":\"R20\",\"reported\":\"queue\"}\n",
+      "events": [
+        {
+          "name": "R01-858F46AE-2A31-4BF5-BA4F-9F1F3FA19520.json",
+          "sha256": "311eb1e693b241eb96e0980b5336e69b5a285430ab01e3f00263c20e707c632d",
+          "bytes": "{\"time\":\"2026-12-17T16:26:38Z\",\"destination\":\"queue\",\"id\":\"R01\"}"
+        },
+        {
+          "name": "R02-F7BE6735-7F66-4BC2-95A8-9134416A21C7.json",
+          "sha256": "98f48391579a4eec28c8c609d82af054a503ac342fa17fb3f0f7e0c74f0386de",
+          "bytes": "{\"time\":\"2026-12-17T16:26:39Z\",\"destination\":\"queue\",\"id\":\"R02\"}"
+        },
+        {
+          "name": "R03-6D382383-7058-4984-88F7-ADD8277909FD.json",
+          "sha256": "a6aad5431989129fb4a598cb9a39501e377ac4cacdd13572c30a06cc0ad099bb",
+          "bytes": "{\"time\":\"2026-12-17T16:26:41Z\",\"destination\":\"queue\",\"id\":\"R03\"}"
+        },
+        {
+          "name": "R04-698241AC-2A7C-4E14-8DB9-922B62FE3FAF.json",
+          "sha256": "b8cdc7d964f61b63402fa0fa7588aa55973afa80159c62505bc0b707a92989af",
+          "bytes": "{\"time\":\"2026-12-17T16:26:42Z\",\"id\":\"R04\",\"destination\":\"grant\"}"
+        },
+        {
+          "name": "R05-AFA06DC2-DE1F-4397-8809-8FEEE60232AB.json",
+          "sha256": "f5b04a4ea95acb90f01a08500772971145cc986b145a061fc2dbf3bf70fbb865",
+          "bytes": "{\"time\":\"2026-12-17T16:26:44Z\",\"id\":\"R05\",\"destination\":\"grant\"}"
+        },
+        {
+          "name": "R06-E64AE92C-2514-4822-BBC8-8E07187EF2F0.json",
+          "sha256": "d430556d16d3769d7b16a4a5f1cfd93b8ef3d584936bbfc3de7f1276e501b306",
+          "bytes": "{\"id\":\"R06\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:26:45Z\"}"
+        },
+        {
+          "name": "R07-F6421227-8A37-477B-B170-3BDBC313DD57.json",
+          "sha256": "6a53e5eae2f3aa7bd24ce804912301235e00e352148d9f241478c75e2902e01f",
+          "bytes": "{\"id\":\"R07\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:26:47Z\"}"
+        },
+        {
+          "name": "R08-F855EE27-DDAE-4B9B-8326-25E6CC8B5EC9.json",
+          "sha256": "91f54bc4ed13432099f8445490a84ee21867b6c2a146023f676b3e129d4f6ce8",
+          "bytes": "{\"id\":\"R08\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:26:48Z\"}"
+        },
+        {
+          "name": "R09-3564499E-F60B-4F1C-BA2D-DF4328BB6095.json",
+          "sha256": "b449891a2e25e1a2a0b8c39c08877435feb89c90e763deb0717d7f05460132d0",
+          "bytes": "{\"id\":\"R09\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:26:49Z\"}"
+        },
+        {
+          "name": "R10-7FFD9EB0-B32A-4376-8276-BF46708E6B4B.json",
+          "sha256": "d2f5ed8618e601fab40ee80fbd53210499dbead24027729bb4b06d5827919d99",
+          "bytes": "{\"id\":\"R10\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:26:51Z\"}"
+        },
+        {
+          "name": "R11-FCD6FB48-B713-4532-B7C4-6D5725401248.json",
+          "sha256": "87ccce76d51217007570a41d616ef7a78ffcb06cbf97dc0985fc9a0de1f1b9b5",
+          "bytes": "{\"destination\":\"queue\",\"id\":\"R11\",\"time\":\"2026-12-17T16:26:52Z\"}"
+        },
+        {
+          "name": "R12-2745DDE4-5F61-4875-BFB2-203C9FB38319.json",
+          "sha256": "bb7a60910b56f963857e0cc8f3dee3c03717db1f9d8a54f094cf8aa65c2fba98",
+          "bytes": "{\"destination\":\"queue\",\"id\":\"R12\",\"time\":\"2026-12-17T16:26:54Z\"}"
+        },
+        {
+          "name": "R13-D6171F63-207C-4CEF-98E4-C95DEEDAE4F3.json",
+          "sha256": "ea06ab62508e0b730e03c61731805530189ec0a528853a82e31e5347a6efed8b",
+          "bytes": "{\"time\":\"2026-12-17T16:26:55Z\",\"destination\":\"hold\",\"id\":\"R13\"}"
+        },
+        {
+          "name": "R14-79576FC0-9240-4BD0-9835-ACCABB2C1E2B.json",
+          "sha256": "94f35e820db55234f7285afbe100602a60e0283086d5d7db8c5dbc7ecc338e83",
+          "bytes": "{\"time\":\"2026-12-17T16:26:57Z\",\"destination\":\"refer\",\"id\":\"R14\"}"
+        },
+        {
+          "name": "R15-90F429CF-BBA5-4AF4-8E79-08C7D08BB98B.json",
+          "sha256": "cd455cf9327b238cd2538275c7a5d9d533b634d20e3927702cd80663f8f9f62b",
+          "bytes": "{\"time\":\"2026-12-17T16:26:58Z\",\"destination\":\"queue\",\"id\":\"R15\"}"
+        },
+        {
+          "name": "R16-ECD8E6CC-3FAC-4BCE-9D37-8883EAC6B6C6.json",
+          "sha256": "a33681569988334a5bb509ada9b3c31dc0296df911142b57e475541d447685a4",
+          "bytes": "{\"time\":\"2026-12-17T16:26:59Z\",\"destination\":\"hold\",\"id\":\"R16\"}"
+        },
+        {
+          "name": "R17-A9F20810-720A-4442-977A-2B9B3CD4CD84.json",
+          "sha256": "fd86e6f5bb8a0f3b29f2978853fad50e1eedf9041c2a92d39942a57c66689f92",
+          "bytes": "{\"destination\":\"refer\",\"id\":\"R17\",\"time\":\"2026-12-17T16:27:01Z\"}"
+        },
+        {
+          "name": "R18-26FABF61-31E3-463B-AE03-E332F3632BEC.json",
+          "sha256": "2f9d3dab95e16c951dcb99b5dd8b15ba16c43175eddad6e225f9d8158cc199a4",
+          "bytes": "{\"destination\":\"refer\",\"id\":\"R18\",\"time\":\"2026-12-17T16:27:03Z\"}"
+        },
+        {
+          "name": "R19-991B7943-CC1F-4F9F-8D4A-C44231117E01.json",
+          "sha256": "5ff627146c4eb27f0aa61055030f345cb6ba1364a3cad3c9ded8e27ee5e3431a",
+          "bytes": "{\"destination\":\"grant\",\"id\":\"R19\",\"time\":\"2026-12-17T16:27:04Z\"}"
+        },
+        {
+          "name": "R20-226BCDE9-C70F-4FEE-A1E9-34FF140B7CBA.json",
+          "sha256": "68e74363c18ec828dcc561bce7328f7d45c42e2256bf907d1b41ceb4abe00d7b",
+          "bytes": "{\"id\":\"R20\",\"destination\":\"queue\",\"time\":\"2026-12-17T16:27:06Z\"}"
+        }
+      ]
+    },
+    {
+      "label": "B2",
+      "program": "ce5f15fe8411ef846274cfad4da0cd1469d9099e531d18c8527d3028cccbd21e",
+      "started": "2026-12-17T16:27:07.050Z",
+      "ended": "2026-12-17T16:27:36.668Z",
+      "output": "{\"id\":\"R01\",\"reported\":\"queue\"}\n{\"id\":\"R02\",\"reported\":\"queue\"}\n{\"reported\":\"queue\",\"id\":\"R03\"}\n{\"reported\":\"grant\",\"id\":\"R04\"}\n{\"reported\":\"grant\",\"id\":\"R05\"}\n{\"reported\":\"grant\",\"id\":\"R06\"}\n{\"id\":\"R07\",\"reported\":\"queue\"}\n{\"id\":\"R08\",\"reported\":\"grant\"}\n{\"id\":\"R09\",\"reported\":\"grant\"}\n{\"id\":\"R10\",\"reported\":\"grant\"}\n{\"reported\":\"queue\",\"id\":\"R11\"}\n{\"id\":\"R12\",\"reported\":\"queue\"}\n{\"reported\":\"hold\",\"id\":\"R13\"}\n{\"id\":\"R14\",\"reported\":\"refer\"}\n{\"id\":\"R15\",\"reported\":\"queue\"}\n{\"id\":\"R16\",\"reported\":\"hold\"}\n{\"reported\":\"refer\",\"id\":\"R17\"}\n{\"reported\":\"refer\",\"id\":\"R18\"}\n{\"id\":\"R19\",\"reported\":\"grant\"}\n{\"id\":\"R20\",\"reported\":\"queue\"}\n",
+      "events": [
+        {
+          "name": "R01-C1C4ACCA-3ADE-4C21-8CDF-2C8B9DCEC7D8.json",
+          "sha256": "c0928c4354dea1c795bf26b05993e6384fe1b4bfa950d22c47b198460df2d851",
+          "bytes": "{\"time\":\"2026-12-17T16:27:08Z\",\"destination\":\"queue\",\"id\":\"R01\"}"
+        },
+        {
+          "name": "R02-A70C9800-94D7-4A88-8C8C-57760A5997C9.json",
+          "sha256": "3e8f8ea185d78cc69cefe76c6023a3c8e497ebc1a83b497d4ae5ae95e1df9e1e",
+          "bytes": "{\"time\":\"2026-12-17T16:27:09Z\",\"destination\":\"queue\",\"id\":\"R02\"}"
+        },
+        {
+          "name": "R03-DF59A778-2E67-4DFB-8F9D-98A810CEA01D.json",
+          "sha256": "e4897930f540a68fae8ecb29edf05f2bd1bbf1d0d40d66a08a3400c2ad61e9a5",
+          "bytes": "{\"time\":\"2026-12-17T16:27:10Z\",\"destination\":\"queue\",\"id\":\"R03\"}"
+        },
+        {
+          "name": "R04-67845C78-D0CE-42AD-914E-7B6CC4FDA7FF.json",
+          "sha256": "cb5bea0d46d46492318589265fb7baaeff23254781a139c91230b3b07c0814da",
+          "bytes": "{\"time\":\"2026-12-17T16:27:12Z\",\"id\":\"R04\",\"destination\":\"grant\"}"
+        },
+        {
+          "name": "R05-D6A0EB73-8B21-43F0-9167-48FDAD52ACD3.json",
+          "sha256": "77083ee4756142e5e9284011b260e35cc7f313ab692b94acc75b5889d648e222",
+          "bytes": "{\"time\":\"2026-12-17T16:27:13Z\",\"destination\":\"grant\",\"id\":\"R05\"}"
+        },
+        {
+          "name": "R06-61FCB7C9-231A-402A-953F-6A520A1B82D2.json",
+          "sha256": "3011b5bc546d0e21f4f2627732f87427550f5be1f952b0bd2a927ffdee4c07bd",
+          "bytes": "{\"id\":\"R06\",\"time\":\"2026-12-17T16:27:15Z\",\"destination\":\"grant\"}"
+        },
+        {
+          "name": "R07-B78D22C7-819F-46D1-8F59-E9B3CD8B68D6.json",
+          "sha256": "891d35590a90296ce667142472b1f871861ff9a7d8ee84aa56fed7dd720014e5",
+          "bytes": "{\"time\":\"2026-12-17T16:27:16Z\",\"destination\":\"queue\",\"id\":\"R07\"}"
+        },
+        {
+          "name": "R08-B974BC2F-262B-4274-8401-5CF58DC53473.json",
+          "sha256": "493dde300f4453e56f5bd9566bdf667bb278577850ad93b8a1d58931a80af966",
+          "bytes": "{\"destination\":\"grant\",\"time\":\"2026-12-17T16:27:18Z\",\"id\":\"R08\"}"
+        },
+        {
+          "name": "R09-67A4CD03-E36D-4849-A471-CB0FF105BFC0.json",
+          "sha256": "521aff35514fe20342e8e99467dfd81935b3fd7051f8ed5fdd065c63d66868ae",
+          "bytes": "{\"id\":\"R09\",\"destination\":\"grant\",\"time\":\"2026-12-17T16:27:19Z\"}"
+        },
+        {
+          "name": "R10-00E90059-A3C9-4AC9-8AAF-27D8A3FEFD8A.json",
+          "sha256": "83cd80874ebeb2829038c01b50bcd82f64cab550d402c589204467308a1357d2",
+          "bytes": "{\"destination\":\"grant\",\"id\":\"R10\",\"time\":\"2026-12-17T16:27:21Z\"}"
+        },
+        {
+          "name": "R11-3CE6754E-0F2D-4DF4-82B6-85D7C9714EEF.json",
+          "sha256": "855343de5e99c8a19b66d0fc62d4096f38cda59d0036c24a5dc3741d32ab2428",
+          "bytes": "{\"time\":\"2026-12-17T16:27:22Z\",\"id\":\"R11\",\"destination\":\"queue\"}"
+        },
+        {
+          "name": "R12-FEC57F61-6583-46F9-A276-6F96A6CF716D.json",
+          "sha256": "d3ece804b57dd917678fe11bbf6a98c119cdbb1d01172a5efb413bd1161ef283",
+          "bytes": "{\"id\":\"R12\",\"time\":\"2026-12-17T16:27:24Z\",\"destination\":\"queue\"}"
+        },
+        {
+          "name": "R13-B33B84CC-7062-4FC2-B447-2D15F740AA3D.json",
+          "sha256": "8976891cd53955a01fb8d31827036d4c3b633fb1c869da72103a2019e5159c01",
+          "bytes": "{\"time\":\"2026-12-17T16:27:25Z\",\"id\":\"R13\",\"destination\":\"hold\"}"
+        },
+        {
+          "name": "R14-420503F7-A4A5-4607-B75D-1E528E594577.json",
+          "sha256": "c2b9ee92c23bc0777277e5665ab205e5e372efa941f8138c73758cd0213b0dee",
+          "bytes": "{\"time\":\"2026-12-17T16:27:27Z\",\"id\":\"R14\",\"destination\":\"refer\"}"
+        },
+        {
+          "name": "R15-F8C4A81B-77E4-4227-A00C-4DD8F9D16CAB.json",
+          "sha256": "3bba72b7426b5d020a2b17cbdd774689d614e4fd5ef05c6b01bb2c57b8952b3a",
+          "bytes": "{\"time\":\"2026-12-17T16:27:28Z\",\"destination\":\"queue\",\"id\":\"R15\"}"
+        },
+        {
+          "name": "R16-95B05785-A882-4ED0-A823-0DB2651DA9AC.json",
+          "sha256": "4efa6cc933a88a8cb3f109eadadf81c8227f587369f81660c9d2d3945a9dd3b6",
+          "bytes": "{\"destination\":\"hold\",\"time\":\"2026-12-17T16:27:30Z\",\"id\":\"R16\"}"
+        },
+        {
+          "name": "R17-A066A0FF-8D59-4809-A49A-3F6EB85D3CA6.json",
+          "sha256": "da04e3bd712122ba8f88b13656d4d8e77c29f9fded613ba9f4bc66ae18228ec4",
+          "bytes": "{\"id\":\"R17\",\"destination\":\"refer\",\"time\":\"2026-12-17T16:27:31Z\"}"
+        },
+        {
+          "name": "R18-6E2E40DB-ACBE-4777-8B41-ED18A3B064E3.json",
+          "sha256": "868d094306a433e68b4a105ec6c44ee43de0008deffc179dd26f51f57667d7b2",
+          "bytes": "{\"time\":\"2026-12-17T16:27:32Z\",\"id\":\"R18\",\"destination\":\"refer\"}"
+        },
+        {
+          "name": "R19-EAF7E288-38AC-42F1-9B1D-39466FF6FE2E.json",
+          "sha256": "78eeb3d45a959cd256fc7ca41a736fda44a3a1785a9e1ff36e42c5d97bbc50ff",
+          "bytes": "{\"time\":\"2026-12-17T16:27:34Z\",\"destination\":\"grant\",\"id\":\"R19\"}"
+        },
+        {
+          "name": "R20-31DA9CBE-1798-45D0-B6C6-53979D1D3943.json",
+          "sha256": "7e94e38f0e66f15004c2f528e93114006f6ee9eab2c7c0bf4d1c27406cffe5fc",
+          "bytes": "{\"id\":\"R20\",\"time\":\"2026-12-17T16:27:35Z\",\"destination\":\"queue\"}"
+        }
+      ]
+    }
+  ]
+}
