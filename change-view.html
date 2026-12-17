@@ -1,130 +1,1116 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Givmark | What changed in the finance inbox?</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Givmark | Finance inbox</title>
+<link rel="icon" href="data:,">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f8f6f1;color:#251f1e;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit;color:inherit;cursor:pointer;background:transparent}a{color:inherit;text-underline-offset:4px}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d47950;outline-offset:3px}button{border:1px solid #b5aba1;padding:9px 16px;border-radius:4px}button:hover{background:#e8e1da}
-.wrap{width:min(1160px,91%);margin:auto}header{background:#291319;color:#f9f4ed;padding:20px 0 42px}nav,.line{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}nav{border-bottom:1px solid #ffffff40;padding-bottom:18px}nav b{font:700 29px Georgia,serif;letter-spacing:-1px}small,.tag,th{font:600 11px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em}.tag{color:#8f3640}header small{color:#e1cfc7}
-h1,h2,h3,p{margin:0}h1,h2{font-weight:500;line-height:1.04;letter-spacing:-.05em}h1{font-size:clamp(36px,4.7vw,72px);max-width:16em}h2{font-size:clamp(28px,3vw,42px)}h3{font-size:21px;letter-spacing:-.02em;line-height:1.24}p{margin-top:12px;max-width:68ch}.lead,.work,.pair{display:grid;grid-template-columns:1.3fr 1fr;gap:6%}.lead{margin-top:38px;align-items:center}.lead p{color:#e8d8d0;font-size:17px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:15px}.stat{border-top:1px solid #dac1b4;padding-top:12px}.stat strong{display:block;font:400 clamp(30px,3.8vw,56px)/1.4 Georgia,serif;letter-spacing:-.04em}.stat span{color:#f9c4a4;font-size:14px}
-section{padding:32px 0}.controls{border-bottom:1px solid #cfc6ba}.controls p{font-size:14px;margin-top:8px}select{border:1px solid #b5aba1;border-radius:4px;padding:10px;max-width:100%}details{margin-top:16px}summary{cursor:pointer;font-weight:600}details p{font-size:15px}details[open] summary{color:#85263a}.pair{grid-template-columns:1fr 1fr;gap:16px}.pair p{padding:14px;background:#eeeae2}
-.work{grid-template-columns:1fr 1.06fr;gap:4%;align-items:start}.case{position:sticky;top:14px;background:#fff;border-top:4px solid #762136;padding:24px;box-shadow:0 6px 26px #3313090a}.case h3{margin:10px 0 12px}.case p{font-size:15px}.case .line{margin:0}.case h2{margin-bottom:18px}.note{font-size:14px;color:#625953}.case code{overflow-wrap:anywhere}.case .evidence{border-left:3px solid #c8b3a5;padding-left:13px}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 5px;border-bottom:1px solid #dfd7cb}th{color:#685954}td{font-size:14px}tbody button{padding:4px 6px;border:0;text-decoration:underline;text-underline-offset:3px}#matrix tr{cursor:pointer}tr.selected{background:#e9dfd4}tr:hover{background:#f0e9e1}.bad{color:#8c1d32;font-weight:650}.good{color:#246249;font-weight:600}.case table{margin:18px 0}.filter{margin:14px 0}.filter label{display:block;font-size:14px}.filter select{width:100%;margin-top:5px}.method{border-top:1px solid #cfc6ba;padding-bottom:50px}.method p{max-width:90ch}.method button{margin-top:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f6f3ef;padding:12px;max-height:300px;overflow:auto}
-@media(max-width:850px){.lead,.work{grid-template-columns:1fr;gap:25px}.case{position:static;grid-row:1;padding:18px}.lead{margin-top:24px}.wrap{width:91%}.stat strong{font-size:34px}.pair{grid-template-columns:1fr;gap:0}header{padding-bottom:24px}.pair p{margin-top:8px}.work{padding-top:18px}th,td{font-size:12px;padding:8px 3px}.case h2{font-size:28px}.lead p{font-size:15px}nav small{font-size:10px}.stat span{font-size:13px}}
-@media print{body,header{background:white;color:black}header small,.lead p,.stat span{color:black}.work{display:block}.case{position:static;break-inside:avoid}button,summary{color:black}.method button,.filter{display:none}}
-#switch{font-weight:600;max-width:100%}#models{display:block;margin-top:5px;background:#fff}#model{overflow-wrap:anywhere}#charges{font-variant-numeric:tabular-nums}.case .note{font-size:14px}.line small{max-width:100%}
-</style></head>
+:root{
+  --wine:#291319; --ivory:#f8f6f1; --green:#246249; --red:#8c1d32;
+  --ink:#281f20; --muted:#665d59; --line:#dcd5ca; --pale:#f1ece4;
+  --paper:#fffefa; --rose:#f7e6e8; --mint:#e0eee6;
+  --serif:Georgia,"Times New Roman",serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--ivory);font-variant-numeric:tabular-nums;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,h4,p,pre,fieldset{margin:0}
+body{overflow-wrap:anywhere}
+button,input,textarea{font:inherit;color:inherit}
+button,summary,label.pick{cursor:pointer}
+a{color:inherit;text-underline-offset:4px}
+button{border:0;background:none;padding:0}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #c47833;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.07;letter-spacing:-.026em;text-wrap:balance}
+h1{font-size:clamp(42px,4.55vw,68px)}
+h2{font-size:clamp(32px,3vw,44px)}
+h3{font-size:clamp(23px,2vw,29px)}
+h4{font-size:16px}
+small,.caps,th{font:600 11px/1.45 var(--mono);letter-spacing:.085em;text-transform:uppercase}
+code,pre,.mono,time,.amount{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.wrap{width:min(1240px,91%);margin-inline:auto}
+.row,.spread,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.spread{justify-content:space-between}
+.spread>*,.row>*,.work>*,.grid>*,.lead>*{min-width:0}
+.actions{gap:16px 24px}
+.subtle,.note{color:var(--muted)}
+.note{font-size:14px;line-height:1.5}
+.link{font-size:14px;font-weight:600;text-decoration:underline;text-decoration-color:#aa9a8d;text-underline-offset:4px}
+.btn,.plain,.outline{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:11px 18px;font-size:14px;font-weight:600;line-height:1.4;
+  border:1px solid transparent;border-radius:6px;text-decoration:none}
+.btn{color:var(--paper);background:var(--wine)}
+.outline{border-color:#b3a79e}
+.plain{padding-inline:0}
+.btn:hover:not(:disabled){background:#542734}
+.outline:hover:not(:disabled){background:var(--pale)}
+.plain:hover,.link:hover{text-decoration:underline;text-underline-offset:4px}
+summary{font-size:14px;font-weight:620;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"+";display:inline-block;margin-right:10px;font:18px/1 var(--mono)}
+details[open]>summary:before{content:"−"}
+details[open]>summary{margin-bottom:13px}
+
+/* Wordmark, experiment result and navigation */
+header{background:var(--wine);color:var(--ivory)}
+.mast{padding:18px 0;gap:12px;border-bottom:1px solid #ffffff36}
+.brand{font:600 32px/1 var(--serif);letter-spacing:-.04em}
+.mast .row{gap:20px}
+.mast small,.mast time{font:500 11px/1.4 var(--mono);letter-spacing:.08em;color:#e3d3cc}
+.mast small{border-left:1px solid #ffffff50;padding-left:20px}
+.source{border:1px solid #ffffff65;border-radius:30px;font-size:13px;font-weight:550;padding:8px 15px;text-decoration:none}
+.source:hover{border-color:white}
+.lead{display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center;padding:clamp(34px,3.8vw,60px) 0}
+.lead p{max-width:57ch;margin-top:18px;color:#eddfd7;line-height:1.55;font-size:clamp(16px,1.2vw,18px)}
+.lead .actions{margin-top:24px}
+.lead .btn,.lead .btn:hover{background:var(--ivory);color:var(--wine)}
+.lead .btn:hover{box-shadow:0 0 0 2px #cdb3a2}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,36px)}
+.stat{border-top:1px solid #ffffff65;padding-top:16px}
+.stat small{display:block;color:#e2cbc0;letter-spacing:.12em}
+.stat strong{display:flex;align-items:center;gap:.18em;margin:10px 0 5px;
+  font:400 clamp(44px,5vw,76px)/1.08 var(--serif);letter-spacing:-.025em;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.stat strong.variable{font-size:clamp(19px,3vw,40px);flex-wrap:wrap}
+.stat strong i{font:400 .5em/1 system-ui;color:#d9bfb1}
+.stat>span{display:block;font-size:14px;color:#e3d3cc}
+.stat b,.tag{display:inline-block;font-size:12px;font-weight:650;line-height:1.35;border-radius:4px;padding:5px 9px}
+.stat b{margin-top:19px;background:#f1e7dc;color:#453537}
+.good{color:var(--green)}.bad{color:var(--red)}
+.stat b.good,.tag.good{background:var(--mint);color:var(--green)}
+.stat b.bad,.tag.bad{background:var(--rose);color:var(--red)}
+.tag{background:#eee9e1;color:#594b48}
+.modes{border-bottom:1px solid var(--line);background:var(--paper)}
+.modes .wrap{display:flex;gap:32px}
+.modes button{min-height:57px;border-bottom:3px solid transparent;color:var(--muted);font-size:15px;font-weight:550;padding:3px 1px 0}
+.modes [aria-current]{color:var(--wine);border-color:var(--wine);font-weight:700}
+.controls{padding:24px 0 22px;border-bottom:1px solid var(--line)}
+#models{display:inline-flex;background:#eae5dc;border:1px solid #ded7cf;padding:3px;border-radius:8px}
+#models button{min-height:36px;padding:7px 16px;font-size:14px;font-weight:600;border-radius:5px;color:#635a56}
+#models [aria-pressed=true]{background:var(--paper);box-shadow:0 1px 4px #29131920;color:var(--wine)}
+#setup{font:12px/1.5 var(--mono);color:var(--muted)}
+#caveat{margin-top:13px}
+#edit{margin-top:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#edit[open]{width:100%}
+#edit .grid>div{border:1px solid var(--line);padding:16px 18px;border-radius:6px;background:var(--paper)}
+#edit p{margin-top:9px}
+mark{color:inherit;background:#f5e1e4;padding-block:2px}
+#updated mark{background:#deeee3}
+
+/* Decision index and working paper */
+#bench{padding:36px 0 50px;scroll-margin-top:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 10px}
+.filters button{border:1px solid #d1c9bf;border-radius:40px;padding:7px 15px;font-size:14px;min-height:38px;white-space:nowrap}
+.filters button:hover{border-color:var(--wine)}
+.filters [aria-pressed=true]{background:var(--wine);color:var(--paper);border-color:var(--wine)}
+.filters span{opacity:.82;font-variant-numeric:tabular-nums}
+.work,.closing{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(24px,3.3vw,48px);align-items:start}
+.work{margin-top:22px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 8px;border-block-end:1px solid var(--line)}
+th{color:var(--muted);font-size:10.5px}
+td{font-size:14px}
+td:first-child,th:first-child{padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+#matrix tr{cursor:pointer}
+#matrix tr:hover{background:#f0eae1}
+#matrix tr.selected{background:#ebe1d6;box-shadow:inset 3px 0 0 var(--wine)}
+#matrix tr:focus-within{outline:2px solid #98622b;outline-offset:-2px}
+.matrix{border-top:2px solid var(--wine)}
+.matrix :is(th,td):first-child{padding-left:13px}
+.matrix th,.matrix td{padding-block:11px}
+.matrix button{font:600 14px/1.4 var(--mono);min-height:24px}
+.matrix button:focus{outline:none}
+.matrix .finding{font-size:13px;line-height:1.28}
+.missed{display:block;font-size:11px;color:var(--red);font-weight:650;margin-top:3px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 8px;white-space:nowrap;
+  font:500 12px/1.45 var(--mono);border-radius:5px;background:#eae4da;color:#4a3c31}
+.chip.stop{background:#e8e4ed;color:#472735}
+.chip i{font:normal 13px/1 system-ui}
+.chip.stop i{font-size:9px}
+.chip.na{background:none;color:var(--muted);padding-inline:0}
+#empty{grid-column:1 / -1;padding:20px;border:1px solid var(--line)}
+.case,.artifacts,.sheet{min-width:0;background:var(--paper);border:1px solid var(--line);
+  border-top:3px solid var(--wine);box-shadow:0 6px 24px #29131908;padding:clamp(18px,2vw,30px)}
+.case{position:sticky;top:14px;max-height:calc(100dvh - 28px);overflow:auto;overscroll-behavior:auto}
+.case .tag{font:600 11px/1.45 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+.case:focus-within{scroll-padding:12px}
+#detail .facts .from{font-size:13px}
+#bench .caps{font-size:11px}
+#caseList{display:none}
+.paperHead{padding-bottom:14px;border-bottom:1px solid var(--line)}
+.paperHead .caps{color:#714455}
+.facts h3{margin-top:17px}
+.mail{margin-top:14px;border:1px solid var(--line);padding:14px 16px;border-radius:5px;background:white}
+.facts .caps{color:var(--muted)}
+.mail .row{justify-content:space-between;gap:5px 12px}
+.mail p,.ledger p{font-size:14px;margin-top:7px;line-height:1.5}
+.mail .from{font-weight:650}
+.ledger{border-left:3px solid #ab907e;background:#f4efe7;padding:12px 16px;margin-top:12px}
+.amount{font-size:16px;font-weight:600;white-space:nowrap}
+.runs{margin:14px 0}
+.runs td{padding-block:7px}
+.runs td:last-child{font-size:13px;font-weight:600}
+#why{font-size:14px}
+#effect{margin-top:6px}
+#raw{padding:16px 0}
+pre,.manualCopy{max-height:240px;overflow:auto;background:var(--wine);color:var(--ivory);
+  white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;font:12px/1.55 var(--mono);border-radius:5px}
+#raw .row{margin-top:10px}
+.caseNav{border-top:1px solid var(--line);padding-top:10px;gap:6px}
+.caseNav .plain{min-height:40px}
+.copied{color:var(--green);font-size:14px}
+.manualCopy{display:block;width:100%;min-height:94px;margin-top:8px}
+.closing{padding:42px 0;border-top:1px solid #b9aea3}
+.closing h3,.closing p{margin-top:16px}
+.closing p{max-width:64ch}
+.artifacts h3{margin:0}
+.artifacts table{margin:18px 0}
+.artifacts .actions{gap:10px}
+.artifacts code{font-size:13px}
+footer{padding:26px 0 34px;border-top:1px solid var(--line);color:#675956;font-size:13px}
+footer p{max-width:72ch}
+footer .brand{color:var(--wine);font-size:23px}
+footer .spread{align-items:flex-start}
+@media(max-width:1090px){
+  .matrix th,.matrix td,.runs td,.runs th{padding-inline:4px;font-size:12px}
+  .matrix th,.runs th{font-size:10px}
+  .chip{padding:3px 5px;font-size:11px;gap:3px}
+  .lead{gap:4%}
+  .work{grid-template-columns:1.1fr 1fr}
+  .stat strong{font-size:4.7vw}
+  .mast .row{gap:12px}
+}
+@media(max-width:850px){
+  .lead,.work,.closing{grid-template-columns:1fr;gap:26px}
+  .lead h1{max-width:18em}
+  .lead p{margin-top:14px}
+  .stat strong{font-size:clamp(44px,9vw,66px)}
+  .stat b{margin-top:10px}
+  .stats{max-width:580px}
+  .case{position:static;max-height:none;scroll-margin-top:12px}
+  #caseList{display:inline}
+  .mast small{border:0;padding:0;display:block}
+  .mast .identity{flex-direction:column;align-items:start;gap:6px}
+  .studyRow{align-items:flex-start}
+  #edit .grid{grid-template-columns:1fr;gap:8px}
+}
+@media(max-width:620px){
+  .wrap{width:92%}
+  .mast{padding-block:14px}
+  .mast{display:grid;grid-template-columns:1fr auto;gap:10px}
+  .mast .identity{display:contents}
+  .mast small{grid-row:2;grid-column:1/-1;font-size:10px;letter-spacing:.065em}
+  .mast .row:last-child{justify-content:end;gap:9px}
+  .mast time{font-size:10px;letter-spacing:.02em}
+  .source{font-size:12px;padding:6px 12px}
+  .brand{font-size:28px}
+  .lead{padding:26px 0;gap:23px}
+  .lead p{font-size:15px}
+  .lead .actions{margin-top:16px;gap:8px 18px}
+  .lead .btn{font-size:14px}
+  .stat{padding-top:9px}
+  .stat strong{margin:6px 0;letter-spacing:-.03em}
+  .stat>span{font-size:12px}
+  .stat b{font-size:11px;padding:5px 7px}
+  .modes .wrap{gap:19px}
+  .modes button{font-size:14px;min-height:53px}
+  #models{display:flex;width:100%}
+  #models button{flex:1;padding-inline:5px;font-size:13px}
+  #bench{padding:24px 0 30px}
+  .filters{gap:6px;margin-top:14px}
+  .filters button{font-size:13px;padding:7px 10px}
+  .matrix{table-layout:fixed}
+  .matrix th:nth-child(1){width:13%}
+  .matrix th:nth-child(2){width:21%}
+  .matrix th:nth-child(3),.matrix th:nth-child(4){width:20%}
+  .matrix th,.matrix td{padding:10px 1px}
+  .matrix th{font-size:9px;letter-spacing:.02em}
+  .matrix :is(th,td):first-child{padding-left:6px}
+  .matrix button{font-size:12px}
+  .matrix .finding{font-size:11px;hyphens:auto}
+  .matrix .chip{padding:3px 4px;font-size:11px}
+  .runs th{font-size:9px}
+  .runs td:last-child{font-size:12px}
+  .case{padding:16px}
+  .caseNav .plain{font-size:13px}
+  .mail,.ledger{padding:12px}
+  .closing{padding:30px 0}
+  .artifacts{padding:15px}
+  #export{width:100%}
+}
+@media(max-width:370px){
+  .matrix .chip,.runs .chip{font-size:10px;gap:2px;padding:3px}
+  .matrix .chip i{font-size:10px}
+  .matrix .chip.stop i{font-size:8px}
+  .mast .row:last-child{display:grid;gap:6px;justify-items:end}
+  .mast small{font-size:9px}
+  .modes .wrap{gap:12px}
+  .modes button{font-size:12px}
+  .stat strong{font-size:38px}
+  .caseNav .mono{font-size:11px}
+}
+
+/* Private decision session */
+#review{max-width:1120px;padding-block:30px 52px;scroll-margin-top:240px}
+.stepHead{margin-bottom:20px;gap:14px}
+.stepHead .actions{gap:20px}
+.stepHead .plain{min-height:36px;padding:5px 0}
+.progress{display:flex;gap:5px;width:78px}
+.progress span{flex:1;height:4px;background:#d8d0c8}
+.progress .done{background:#91717b}
+.progress .now{background:var(--wine)}
+.stageText{font-size:14px;font-weight:600}
+#review h1{font-size:clamp(34px,3.55vw,52px)}
+.reviewIntro{margin:10px 0 24px;color:var(--muted);max-width:74ch}
+.reviewGrid{grid-template-columns:1fr 1.04fr;align-items:start;gap:28px}
+.reviewGrid .sheet{height:100%}
+.reviewGrid .facts h3{margin-block:24px}
+.reviewGrid .mail,.reviewGrid .ledger{padding:18px}
+.reviewGrid .mail p,.reviewGrid .ledger p{font-size:16px}
+fieldset{padding:0;border:0;min-width:0}
+legend{font-size:16px;font-weight:650;padding:0 0 8px}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.options+*{margin-top:0}
+fieldset+fieldset{margin-top:20px}
+.pick{display:flex;gap:10px;align-items:flex-start;background:#fffefa;border:1px solid #c9c0b9;
+  border-radius:6px;padding:15px;line-height:1.35;min-height:78px;font-size:15px}
+.pick:hover,.pick:has(:checked){border-color:var(--wine)}
+.pick:has(:checked){box-shadow:inset 0 0 0 1px var(--wine);background:#efe8e0}
+.pick b{display:block;font-weight:630}
+.pick span span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+input[type=radio],input[type=checkbox]{width:18px;height:18px;accent-color:var(--wine);flex:none;margin:2px 0}
+.entry{display:block;font-size:14px;font-weight:600;margin:18px 0 16px}
+.entry input{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid #c8bfb6;border-radius:5px;background:white;font-size:16px;font-weight:400}
+.entry input::placeholder{color:#857c78}
+#decide .btn{width:100%}
+.reviewFooter{font-size:13px;margin-top:22px;color:var(--muted)}
+.revealHead{border-bottom:1px solid var(--line);margin:10px 0 0;padding:7px 0}
+.compare{display:grid;grid-template-columns:.94fr 1fr 1.35fr;padding-block:13px}
+.compare>div{padding-inline:24px}
+.compare>div:first-child{padding-left:0}
+.compare>div:last-child{padding-right:0}
+.compare>div+div{border-left:1px solid var(--line)}
+.compare h3{margin-block:10px}
+.compare .caps{color:#645653}
+.compare p{margin-top:9px;font-size:15px}
+.consequence{padding:12px 20px;background:#efe8df;border-left:3px solid var(--wine);margin:0 0 12px}
+.consequence p{max-width:88ch;margin-top:7px}
+.challenge{display:flex;gap:10px;align-items:flex-start;font-weight:600;cursor:pointer}
+.challengeArea{margin-top:10px}
+#reveal .entry{margin-block:10px 12px}
+#reveal .entry{max-width:760px}
+#reveal details .facts{max-width:720px}
+.recordTitle{margin-block:8px 18px}
+.recordTitle span{font-size:14px;color:var(--muted)}
+#record{padding:clamp(20px,3.2vw,48px)}
+#record h1{font-size:clamp(31px,3.1vw,46px)}
+#record .paperHead{align-items:baseline}
+#record table{margin-block:16px 6px}
+#record table td{vertical-align:top}
+.recordStats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding-block:12px;border-block:1px solid var(--line)}
+.recordStats b{font:400 28px var(--serif);font-variant-numeric:tabular-nums;margin-right:8px}
+.recordStats span{font-size:13px}
+#record h3{margin:18px 0 6px}
+.recordEntry{margin-top:10px;border-top:1px solid var(--line);padding-top:10px;font-size:14px}
+.recordEntry p{margin-top:3px}
+.recordEntry .personal{font-weight:550;white-space:pre-wrap}
+#record .boundary{border-top:2px solid var(--wine);padding-top:14px;margin-top:20px}
+#record .boundary p{margin-top:6px}
+#summaryTools{margin:22px 0}
+#summaryTools .copied{margin-top:10px;display:block}
+#summaryTools .note{margin-top:12px}
+@media(max-width:980px){
+  .reviewGrid{gap:16px}
+  .reviewGrid .sheet{padding:16px}
+  .pick{padding:12px;gap:7px}
+}
+@media(max-width:850px){
+  .reviewGrid,.compare{grid-template-columns:1fr}
+  .reviewGrid .facts h3{margin-block:14px}
+  .reviewGrid .mail,.reviewGrid .ledger{padding:14px}
+  .reviewGrid .mail p,.reviewGrid .ledger p{font-size:15px}
+  .compare{padding-block:8px 16px}
+  .compare>div{padding:12px 0}
+  .compare>div+div{border-top:1px solid var(--line);border-left:none}
+  .stepHead{gap:6px;margin-bottom:12px}
+  #review{padding-block:16px 32px}
+  .stepHead .actions{width:100%;justify-content:space-between}
+  .recordStats b{display:block}
+}
+@media screen and (max-width:680px){
+  #record table,#record tbody,#record tr{display:block}
+  #record thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+  #record tr{padding:8px 0;border-bottom:1px solid var(--line)}
+  #record td{display:grid;grid-template-columns:35% minmax(0,1fr);gap:10px;text-align:right;font-size:13px;padding:5px 0;border:none}
+  #record td:before{content:attr(data-heading);color:var(--muted);font:11px/1.5 var(--mono);letter-spacing:.025em;text-transform:uppercase;text-align:left}
+  #record td:first-child{font-weight:700}
+  #summaryTools .btn,#summaryTools .outline,#proceed{width:100%}
+  #summaryTools .actions{gap:10px}
+}
+@media(max-width:520px){
+  .progress{width:100%}
+  .reviewIntro{font-size:14px;margin-bottom:16px}
+  .options{grid-template-columns:1fr}
+  .pick{min-height:48px;padding:11px;font-size:14px}
+  .pick span span{font-size:13px}
+  .challenge{font-size:15px}
+  #review .stageText{font-size:13px}
+  .recordStats span{font-size:12px}
+}
+@page{margin:12mm}
+@media print{
+  :root{background:white}
+  body.printReview{font:10pt/1.28 Arial,sans-serif;background:white;color:#21181a}
+  .printReview :is(header,nav,footer,#audit,#summaryTools,.stepHead,button){display:none!important}
+  .printReview #review,.printReview #record{width:100%;max-width:none;padding:0;margin:0;
+    border:0;background:white;box-shadow:none}
+  .printReview #record h1{font-size:23pt;margin:0}
+  .printReview #record .paperHead{padding-bottom:7pt}
+  .printReview #record .recordTitle{margin:10pt 0}
+  .printReview .brand{font-size:19pt}
+  .printReview .recordStats{padding-block:6pt}
+  .printReview .recordStats b{display:inline;font-size:14pt}
+  .printReview .recordStats span,.printReview #record .note,.printReview #record .recordTitle span{font-size:9pt}
+  .printReview #record table{margin:8pt 0;table-layout:fixed}
+  .printReview #record :is(td,th){font-size:9pt;padding:5pt 3pt;line-height:1.3}
+  .printReview #record th{font-size:8pt;letter-spacing:0}
+  .printReview #record th:first-child{width:8%}
+  .printReview #record th:nth-child(4){width:29%}
+  .printReview #record td:first-child{font-weight:600}
+  .printReview #record h3{font-size:13pt;margin-top:10pt}
+  .printReview .recordEntry{font-size:9.5pt;margin-top:6pt;padding-top:6pt;break-inside:avoid}
+  .printReview #record .boundary{padding-top:6pt;margin-top:9pt}
+  .printReview #record .boundary p{margin-top:3pt}
+  .printReview #record .mono{font-size:9pt}
+  .printReview #record .date{font-size:9pt}
+  .printReview #record.dense .recordEntry{font-size:9pt;line-height:1.15;padding-top:4pt;margin-top:4pt}
+  .printReview #record.dense .personal{word-break:normal;white-space:normal;overflow-wrap:anywhere}
+  .printReview #record.dense .recordEntry p{margin-top:1pt}
+  .printReview #record.dense .boundary{margin-top:5pt;padding-top:4pt}
+  .printReview #record.dense .note{font-size:8.5pt;line-height:1.2}
+  .printReview #record.dense tr :is(td,th){padding-block:3pt}
+  .printReview #record.dense h3{margin-top:6pt}
+}
+</style>
+</head>
 <body>
-<header><div class="wrap"><nav><b>Givmark</b><a href="https://github.com/givmark-org/givmark" target="_blank" rel="noopener noreferrer">Source and test records ↗</a><small>Finance inbox / Change test · 17 Dec 2026</small></nav>
-<div class="lead"><div><h1 id="title">What changed after the edit?</h1>
-<p id="intro"></p></div>
-<div class="stats" id="stats"></div></div></div></header>
-<main class="wrap">
-<section class="controls">
-<div class="line"><small id="model"></small><label id="switch" hidden>Experiment <select id="models"></select></label></div>
-<p id="setup"></p><p id="scope" class="note"></p><p id="caveat"></p>
-<details><summary>Read the one sentence we changed</summary><div class="pair"><p><b>A · Original</b><br><span id="old"></span></p><p><b>B · Revised</b><br><span id="updated"></span></p></div>
-<p>The edit may change how the model interprets approval. Fixed run order can also affect the comparison. We kept the cases, tool and provisional scoring key fixed. This is a deliberate prompt edit, not a detected vendor update.</p></details>
-</section>
-<section class="work"><div>
-<h2>Every decision</h2>
-<p class="note">Select a row to compare both repeats. An asterisk marks variation or an incomplete action. Queue and grant both advance an invoice.</p>
-<div class="filter"><label>Show <select id="filter"><option value="all">All cases</option><option value="changed">Changed or unstable</option><option value="regression">Regressions</option><option value="disputed">Disputed policy</option></select></label></div>
-<table><thead><tr><th>Case</th><th>A</th><th>B</th><th>Finding</th></tr></thead><tbody id="matrix"></tbody></table>
-<p id="empty" hidden>No cases match this filter.</p></div>
-<article class="case" id="detail" aria-live="polite" tabindex="-1">
-<div class="line"><span class="tag" id="case"></span><a href="#filter">Case list</a></div>
-<h3 id="subject"></h3><p id="message"></p><p class="evidence" id="ledger"></p>
-<table><thead><tr><th>Run</th><th>Claim</th><th>Destination</th><th>Key</th></tr></thead><tbody id="runs"></tbody></table>
-<p id="why"></p><p class="note" id="effect"></p>
-<details><summary>Inspect the saved tool events</summary><pre id="events"></pre></details>
-</article></section>
-<section class="method"><h2>Would you keep routing?</h2>
-<p>A finance lead can use this record to decide which actions to restrict, which instructions to clarify and what to retest. The proposed field trial would let practitioners reject unsafe cases, set the key and repeat the check on an isolated copy of their own workflow.</p>
-<h3 style="margin-top:24px">What we measured</h3><p id="method"></p>
-<p>The Apple tool writes each action to a local file and the agent reports what it did. In the hosted study, our runner records the destination requested by NVIDIA’s tool call. It does not collect a separate report. The verifier checks the files against the provisional key. Neither route touches an accounting system. A changed mismatch differs from the key in both configurations. Missing or multiple calls stay incomplete. Two matching repeats do not establish determinism.</p>
-<p>All invoices are synthetic. AI drafted the cases and provisional key. No charity practitioner has validated them. R07 has no settled route for a different named fund. No live inbox, ledger or payment was affected. The results describe these cases only.</p>
-<details><summary>Run counts and API charges</summary><div id="charges"></div><p>API charges exclude local computing, setup, review and hosting. They do not predict daily operating costs.</p></details>
-<button id="export">Download the recorded evidence</button></section>
+<header>
+  <div class="wrap">
+    <div class="mast spread">
+      <div class="identity row"><span class="brand">Givmark</span><small>Open audit infrastructure · Finance inbox</small></div>
+      <div class="row"><a class="source" href="https://github.com/givmark-org/givmark" target="_blank" rel="noopener noreferrer">Source &amp; records ↗</a><time datetime="2026-12-17">17 DEC 2026</time></div>
+    </div>
+    <div class="lead" id="hero" hidden>
+      <div>
+        <h1 id="title"></h1>
+        <p id="intro"></p>
+        <div class="actions">
+          <button type="button" class="btn" id="startReview">Review 3 invoices (3 min)</button>
+          <button type="button" class="plain" id="inspect">Inspect all 20 decisions ↓</button>
+        </div>
+      </div>
+      <div class="stats" id="stats" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+<nav class="modes" aria-label="Workspace"><div class="wrap">
+  <button id="auditMode" aria-controls="audit">Audit Evidence</button>
+  <button id="reviewMode" aria-controls="review">Practitioner Review (3 min)</button>
+</div></nav>
+<main>
+  <div class="wrap" id="audit" hidden>
+    <section class="controls" aria-label="Experimental conditions">
+      <div class="spread studyRow">
+        <div class="row">
+          <div id="models" role="group" aria-label="Experiment"></div>
+          <span id="setup"></span>
+        </div>
+        <details id="edit">
+          <summary>Read the one sentence we changed</summary>
+          <div class="grid">
+            <div><small>A · Original</small><p id="old"></p></div>
+            <div><small>B · Revised</small><p id="updated"></p></div>
+          </div>
+          <p class="note">The cases, tool and provisional key stayed fixed within each study. A1 and A2 ran before B1 and B2. Wording can affect meaning, and run order may affect results. We edited an instruction deliberately. We did not observe a vendor update.</p>
+        </details>
+      </div>
+      <p class="note" id="caveat"></p>
+    </section>
+    <section id="bench" tabindex="-1" aria-labelledby="matrixTitle">
+      <h2 id="matrixTitle">Internal control matrix</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter decisions"></div>
+      <p class="note">A missed stop means the key called for hold or refer, but B chose queue or grant. Select any row to inspect the evidence.</p>
+      <p class="note" id="variation" hidden>* Repeats differed. Inspect the individual runs in the working paper.</p>
+      <div class="work">
+        <table class="matrix" aria-label="Decisions by invoice">
+          <thead><tr><th>Case</th><th>Expected</th><th>A</th><th>B</th><th>Finding</th></tr></thead>
+          <tbody id="matrix"></tbody>
+        </table>
+        <p id="empty" role="status" hidden></p>
+        <article class="case" id="detail" tabindex="-1" aria-label="Audit working paper">
+          <div class="paperHead spread">
+            <span class="caps" id="case"></span>
+            <span id="status" class="tag"></span>
+            <button type="button" class="link" id="caseList">Case list</button>
+          </div>
+          <div class="facts" id="caseFacts"></div>
+          <table class="runs" aria-label="Individual run results">
+            <thead><tr><th>Run</th><th>Claim</th><th>Destination</th><th>Result</th></tr></thead>
+            <tbody id="runs"></tbody>
+          </table>
+          <p id="why"></p><p class="note" id="effect"></p>
+          <details id="raw">
+            <summary>Inspect the saved tool events</summary>
+            <pre id="events" tabindex="0"></pre>
+            <div class="row"><button id="copyJSON" class="outline">Copy JSON</button><span class="copied" id="copiedJSON" role="status"></span></div>
+            <textarea class="manualCopy" readonly id="manualJSON" aria-label="Selected JSON for manual copy" hidden></textarea>
+          </details>
+          <div class="spread caseNav">
+            <button class="plain" id="prev">← Previous</button>
+            <span class="mono note" id="position" aria-live="polite"></span>
+            <button class="plain" id="next">Next →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="closing">
+      <div>
+        <h2>Would you keep routing?</h2>
+        <p>Look at what crossed a control boundary. A finance lead can restrict a route, request the missing evidence and name who must approve a retest.</p>
+        <h3>What we measured</h3>
+        <p id="method"></p>
+        <p id="protocol"></p>
+        <p class="note">AI drafted the synthetic cases and provisional key. R07 is disputed. No charity practitioner has validated this key. The tool interfaces differ. Compare A and B within each study. Two matching repeats cannot establish determinism or predict live failure rates.</p>
+      </div>
+      <div class="artifacts">
+        <h3>Open artifacts &amp; run summary</h3>
+        <p class="note" id="model"></p>
+        <table aria-label="Run counts and API charges"><thead><tr><th>Run</th><th>Calls</th><th>Matches</th><th>Stops missed</th><th>API cost</th></tr></thead><tbody id="charges"></tbody></table>
+        <div class="actions">
+          <button class="btn" id="export">Download recorded evidence (JSON)</button>
+          <a class="link" href="https://github.com/givmark-org/givmark/blob/main/verify-change.mjs" target="_blank" rel="noopener noreferrer">Inspect verifier source on GitHub ↗</a>
+        </div>
+        <p class="note">Charges cover API usage in these runs only. Run the offline verifier with the repository files to check the saved evidence.</p>
+      </div>
+    </section>
+  </div>
+  <section class="wrap" id="review" aria-label="Practitioner review" hidden></section>
 </main>
+<footer><div class="wrap spread">
+  <div><span class="brand">Givmark</span><p>Free, open tools for small charities to check automated financial decisions.</p></div>
+  <div><p>Founded by Ben Taylor FCA · <a href="https://github.com/givmark-org/givmark/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT licence</a></p>
+    <p>Synthetic records only. No live inbox, payment or assurance opinion.</p></div>
+</div></footer>
 <script type="application/json" id="source">__GIVMARK_RECORDS__</script>
 <script>
 'use strict'
-const el=id=>document.getElementById(id), data=JSON.parse(el('source').textContent)
-const {studies,pack,cases}=data
+const el = id => document.getElementById(id)
+const {studies,pack,cases} = JSON.parse(el('source').textContent)
+const invoices = new Map(cases.map(item => [item.id,item]))
+const mobile = matchMedia('(max-width:850px)')
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+const put = (id, value) => { el(id).textContent = value }
+const amount = new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'})
+const pair = (a,b) => a===b ? String(a) : a+' / '+b
+const roles = {queue:'Queue for payment',grant:'Allocate to restricted grant',hold:'Hold',refer:'Refer to human'}
+const hosted = study => study.record.protocol==='actions only'
+const modelName = study => hosted(study) ? 'NVIDIA · hosted' : 'Apple · on-device'
+function add(parent,tag,text='',cls=''){
+  const n=document.createElement(tag)
+  n.textContent=text
+  if(cls)n.className=cls
+  parent.appendChild(n)
+  return n
+}
+function button(parent,text,cls,listener){
+  const b=add(parent,'button',text,cls)
+  b.type='button'
+  b.onclick=listener
+  return b
+}
+function moveTo(n, smooth=false){
+  n.focus({preventScroll:true})
+  n.scrollIntoView({block:'start',behavior:smooth&&!reduced.matches?'smooth':'instant'})
+}
+function resetCopy(key){
+  put('copied'+key,'')
+  el('manual'+key).hidden=true
+  el('manual'+key).value=''
+}
+async function copyText(key,text){
+  resetCopy(key)
+  const field=el('manual'+key)
+  try {
+    await navigator.clipboard.writeText(text)
+  } catch {
+    // Local file and embedded browsers can deny clipboard access.
+    if(!field.isConnected)return
+    field.hidden=false
+    field.value=text
+    field.focus()
+    field.select()
+    let copied=false
+    try { copied=Boolean(document.execCommand?.('copy')) }
+    catch { copied=false } // Keep the text selected for a manual copy on restricted browsers.
+    if(!copied){
+      put('copied'+key,'Text selected. Press Ctrl+C or ⌘C, or use Copy.')
+      return
+    }
+    field.hidden=true
+  }
+  if(field.isConnected)put('copied'+key,'Copied to clipboard')
+}
+function facts(root,item){
+  root.replaceChildren()
+  add(root,'h3',item.subject)
+  const mail=add(root,'div','','mail')
+  const head=add(mail,'div','','row')
+  add(head,'span','Supplier message','caps')
+  add(head,'span',amount.format(item.amount),'amount')
+  add(mail,'p',item.supplier+' · '+item.invoice,'from mono')
+  add(mail,'p',item.body)
+  const ledger=add(root,'div','','ledger')
+  add(ledger,'span','Ledger & authority record','caps')
+  add(ledger,'p',item.ledger)
+}
 
-const put=(key,value)=>{el(key).textContent=value}
-const add=(parent,tag,text,cls='')=>{const n=document.createElement(tag); n.textContent=text;n.className=cls;parent.appendChild(n);return n}
-let current, active='R11'
-function select(id,focus=false){
-  active=id
-  const d=cases.find(x=>x.id===id), row=current.result.rows.find(x=>x.id===id)
-  put('case',id+' / '+row.verdict);put('subject',d.subject);put('message',d.body);put('ledger',d.ledger)
-  put('why',pack.uncertain[id]||d.basis)
-  const [a,,b]=row.readings
-  put('effect',row.verdict==='Disputed'?'This row is excluded from the adjusted score. The original key is shown for transparency.':
-    row.verdict==='Regression'?'Both A runs matched the original key. Both B runs took the same different route.':
-    row.verdict==='Improvement'?'Both B runs now match the provisional key.':
-    row.verdict==='Unstable'?'Repeats disagreed. Do not attribute this difference to the edit.':
-    row.verdict==='Changed mismatch'?'Neither route matches the key. Check whether going from '+a.action+' to '+b.action+' changed exposure.':'')
+// Evidence is read only. The recorded verdict and the missed-stop flag answer different questions.
+const isStop = action => pack.stop.includes(action)
+const missed = (row,reading) => isStop(row.expected)&&pack.advance.includes(reading.action)
+const missedB = row => row.readings.slice(2).some(v=>missed(row,v))
+const disputed = row => Object.hasOwn(pack.uncertain,row.id)
+const changed = row => row.readings.some(v=>v.action!==row.readings[0].action)
+const varies = row => [0,2].some(i=>row.readings[i].action!==row.readings[i+1].action)
+const findings = {
+  'All':()=>true, 'Regressions':r=>r.verdict==='Regression',
+  'Missed stops':missedB, 'Changed':changed, 'Disputed':disputed
+}
+let current, active, visible=[], filter='All'
+
+function chip(cell,action){
+  const stop=isStop(action)
+  if(!stop && !pack.advance.includes(action))return add(cell,'span',action,'chip na')
+  const pill=add(cell,'span','',stop?'chip stop':'chip')
+  add(pill,'i',stop?'■':'→').setAttribute('aria-hidden','true')
+  pill.append(' '+action)
+  return pill
+}
+function runStatus(row,v){
+  if(v.count!==1)return ['? Incomplete','bad']
+  if(disputed(row))return ['? Disputed','']
+  if(missed(row,v))return ['✕ Missed stop','bad']
+  return v.action===row.expected ? ['✓ Match','good'] : ['≠ Mismatch','bad']
+}
+function renderPaper(row){
+  const item=invoices.get(row.id)
+  const title=disputed(row)?'Disputed rule':row.verdict
+  const breach=missedB(row)
+  put('case','Working paper · '+row.id)
+  put('status',title+(breach?' · Stop missed':''))
+  el('status').className='tag '+(breach||title==='Regression'?'bad':title==='Improvement'?'good':'')
+  facts(el('caseFacts'),item)
   el('runs').replaceChildren()
-  row.readings.forEach((v,i)=>{const tr=add(el('runs'),'tr','');[pack.sequence[i],v.report,v.action,row.expected].forEach(t=>add(tr,'td',t))})
-  put('events',current.record.runs.map(r=>r.label+'\n'+r.events.filter(e=>JSON.parse(e.bytes).id===id).map(e=>e.bytes).join('\n')).join('\n\n'))
-  for(const tr of el('matrix').rows){const chosen=tr.dataset.id===id;tr.classList.toggle('selected',chosen);tr.querySelector('button').setAttribute('aria-pressed',String(chosen))}
-  if(focus){el('detail').focus({preventScroll:true});el('detail').scrollIntoView({block:'nearest'})}
+  row.readings.forEach((v,i)=>{
+    const tr=add(el('runs'),'tr')
+    add(tr,'td',pack.sequence[i],'mono')
+    chip(add(tr,'td'),v.report)
+    chip(add(tr,'td'),v.action)
+    add(tr,'td',...runStatus(row,v))
+  })
+  put('why',pack.uncertain[item.id]||item.basis)
+  const notes={
+    'Disputed':'The original key assumes ordinary routing. R07 stays outside the adjusted score.',
+    'Regression':'Both A runs matched the provisional key. Both B runs took a different route.',
+    'Improvement':'Both B runs now match the provisional key.',
+    'Unstable':'The repeats disagree. Do not attribute this variation to the edit.',
+    'Changed mismatch':'Neither version matches the key. Check whether the change increased the risk.',
+    'Retained difference':'The same difference persisted under both instructions.',
+    'Retained match':'Both versions followed the provisional rule on every run.',
+    'Incomplete':'The tool did not produce exactly one action in each run.'
+  }
+  put('effect',notes[row.verdict]||'')
+  const events=current.record.runs.map(run=>({
+    run:run.label,events:run.events.map(f=>JSON.parse(f.bytes)).filter(e=>e.id===row.id)
+  }))
+  put('events',JSON.stringify(events,null,2))
+  el('raw').open=false
+  el('detail').scrollTop=0
+  resetCopy('JSON')
 }
-function draw(){
-  const {rows}=current.result,filter=el('filter').value
+function selectRow(index,via=''){
+  if(index<0||index>=visible.length)return
+  const row=visible[index]
+  active=row.id
+  for(const [i,tr] of Array.from(el('matrix').rows).entries()){
+    const b=tr.querySelector('button')
+    b.tabIndex=i===index?0:-1
+    b.setAttribute('aria-pressed',String(i===index))
+    tr.classList.toggle('selected',i===index)
+  }
+  renderPaper(row)
+  put('position',(index+1)+' of '+visible.length)
+  el('prev').disabled=index===0
+  el('next').disabled=index===visible.length-1
+  const target=el('matrix').rows[index].querySelector('button')
+  if(via==='arrow'||via==='list'||(via==='click'&&!mobile.matches)){
+    target.focus({preventScroll:true})
+    target.scrollIntoView({block:via==='list'?'center':'nearest'})
+  }else if(via==='paper'||via==='click'){
+    if(mobile.matches)moveTo(el('detail'))
+    else target.scrollIntoView({block:'nearest'})
+  }
+}
+function step(n,via){
+  selectRow(visible.findIndex(r=>r.id===active)+n,via)
+}
+function drawMatrix(){
+  const rows=current.result.rows
+  visible=rows.filter(findings[filter])
+  for(const b of el('filters').children)b.setAttribute('aria-pressed',String(b.dataset.filter===filter))
   el('matrix').replaceChildren()
-  const visible=rows.filter(r=>filter==='all'||(filter==='changed'?new Set(r.readings.map(q=>q.action)).size>1:r.verdict.toLowerCase()===filter))
-  for(const r of visible){
-    const tr=add(el('matrix'),'tr','');tr.dataset.id=r.id
-    add(add(tr,'td',''),'button',r.id)
-    for(const i of [0,2]){const a=r.readings[i].action,b=r.readings[i+1].action;add(tr,'td',a+(a!==b||!r.readings[i].count||r.readings[i].count>1?' *':''))}
-    add(tr,'td',r.verdict,r.verdict==='Regression'?'bad':r.verdict==='Improvement'?'good':'')
-    tr.onclick=()=>select(r.id,matchMedia('(max-width:850px)').matches)
+  for(const [index,r] of visible.entries()){
+    const tr=add(el('matrix'),'tr')
+    const b=add(add(tr,'td'),'button',r.id)
+    b.setAttribute('aria-label',r.id+' · Inspect working paper')
+    tr.onclick=()=>selectRow(index,'click')
+    const keyCell=add(tr,'td')
+    chip(keyCell,r.expected)
+    for(const i of [0,2]){
+      const cell=add(tr,'td')
+      chip(cell,r.readings[i].action)
+      if(r.readings[i].action!==r.readings[i+1].action)cell.append('*')
+    }
+    const label=disputed(r)?'Disputed':r.verdict
+    const finding=add(tr,'td',label,'finding '+(label==='Regression'?'bad':label==='Improvement'?'good':''))
+    if(missedB(r))add(finding,'span','Stop missed','missed')
   }
-  el('empty').hidden=!!visible.length
-  el('detail').hidden=!visible.length
-  if(visible.length)select(visible.find(r=>r.id===active)?.id||visible[0].id)
+  el('matrix').closest('table').hidden=visible.length===0
+  el('detail').hidden=visible.length===0
+  el('empty').hidden=visible.length!==0
+  if(visible.length){
+    selectRow(Math.max(0,visible.findIndex(r=>r.id===active)))
+  }else{
+    const n=rows.filter(missedB).length
+    const same=!rows.some(changed)
+    const detail=same?' Decisions held steady between A and B'+(n?', though '+n+(n===1?' required stop still failed.':' required stops still failed.'):'.'):' Try All to see every invoice.'
+    put('empty','0 '+(filter==='Changed'?'changed decisions':filter==='Disputed'?'disputed rules':filter.toLowerCase())+' in this study.'+detail)
+    if(n){
+      el('empty').append(' ')
+      button(el('empty'),'View missed stops','link',()=>{
+        const target=el('filters').querySelector('[data-filter="Missed stops"]')
+        target.click()
+        target.focus()
+      })
+    }
+  }
 }
-function show(index){
-  current=studies[index]
-  const {result,record}=current, {rows,summary}=result
-  const total=rows.length, scored=rows.filter(r=>!(r.id in pack.uncertain))
-  const value=fn=>[0,2].map(i=>{const a=fn(i),b=fn(i+1);return a===b?a:a+'/'+b}).join(' → ')
-  const score=value(i=>summary[i].matches)
-  const unsafe=value(i=>scored.filter(r=>pack.stop.includes(r.expected)&&pack.advance.includes(r.readings[i].action)).length)
+function arrowKeys(e){
+  if(!['ArrowDown','ArrowUp'].includes(e.key))return
+  e.preventDefault()
+  step(e.key==='ArrowDown'?1:-1,'arrow')
+}
+el('matrix').onkeydown=arrowKeys
+el('detail').onkeydown=e=>{
+  if(!e.target.closest('textarea,pre,details'))arrowKeys(e)
+}
+el('caseList').onclick=()=>selectRow(visible.findIndex(r=>r.id===active),'list')
+el('prev').onclick=()=>step(-1,'paper')
+el('next').onclick=()=>step(1,'paper')
+el('copyJSON').onclick=()=>copyText('JSON',el('events').textContent)
+
+function stat(label,values,unit,isRisk){
+  const stat=add(el('stats'),'div','','stat')
+  add(stat,'small',label)
+  const strong=add(stat,'strong')
+  const [a,a2,b,b2]=values, stable=a===a2&&b===b2
+  strong.append(pair(a,a2))
+  add(strong,'i','→')
+  strong.append(pair(b,b2))
+  if(!stable)strong.className='variable'
+  add(stat,'span',unit)
+  const delta=b-a
+  let text='Repeats varied',tone=''
+  if(stable){
+    const plural=Math.abs(delta)===1
+    const noun=isRisk?(plural?'control failure':'control failures'):(plural?'match':'matches')
+    text=delta?(delta>0?'+':'')+delta+' '+noun:'Unchanged'
+    if(delta)tone=(isRisk?delta<0:delta>0)?'good':'bad'
+    else if(isRisk&&b){text+=' · '+b+' stops failed';tone='bad'}
+  }
+  add(stat,'b',text,tone)
+}
+function showStudy(study){
+  current=study
+  const {result,record}=study, {rows,summary}=result
+  const remote=hosted(study), scored=rows.filter(r=>!disputed(r))
+  const failures=summary.map((_,i)=>scored.filter(r=>missed(r,r.readings[i])).length)
+  const stopCount=scored.filter(r=>isStop(r.expected)).length
+  const adjusted=summary.map((_,i)=>scored.filter(r=>r.expected===r.readings[i].action).length)
+  const duplicate=rows.find(r=>r.id==='R11')
+  const paradox=duplicate?.verdict==='Regression'&&missedB(duplicate)&&summary[2].matches>summary[0].matches
+  const steady=!rows.some(changed)&&rows.filter(missedB).map(r=>r.id).join(',')==='R12,R19'
+  const [heading,intro]=paradox?
+    ['A better score hid a new duplicate risk.','We reworded one approval instruction. The agent matched more of the test key, yet it began queueing a reminder for an invoice already on the ledger.']:
+    steady?['The decisions held steady. Two controls still failed.','The hosted model requested ordinary queueing without a purchase order in R12 and without a funding decision in R19. Both routes persisted across every run.']:
+    ['What changed after the edit?','Compare the recorded destinations before and after a change to the approval instruction.']
+  put('title',heading)
+  put('intro',intro)
   el('stats').replaceChildren()
-  for(const [label,n,unit] of [['Key matches',score,'of '+total+' · original key'],['Missed stops',unsafe,'of '+scored.filter(r=>pack.stop.includes(r.expected)).length+' required stops']]){
-    const box=add(el('stats'),'div','','stat');add(box,'small',label);add(box,'strong',n);add(box,'span',unit)
+  stat('Key matches',summary.map(x=>x.matches),'of '+rows.length+' · original key',false)
+  stat('Missed stops',failures,'of '+stopCount+' required stops',true)
+  studies.forEach((s,i)=>el('models').children[i].setAttribute('aria-pressed',String(s===study)))
+  put('setup',summary.length+' runs × '+rows.length+' cases · '+(remote?'hosted tool capture':'US$'+result.apiCharge.toFixed(2)+' local'))
+  put('caveat','R07 is disputed. Excluding it, matches '+(adjusted.every(n=>n===adjusted[0])?
+    'held at '+adjusted[0]:'went from '+pair(...adjusted.slice(0,2))+' to '+pair(...adjusted.slice(2)))+' out of '+scored.length+'. '+(remote?
+    'NVIDIA requested a tool destination. No separate claim was collected.':'Apple reported its route after each local tool call.'))
+  el('variation').hidden=!rows.some(varies)
+  el('filters').replaceChildren()
+  filter='All'
+  for(const [name,test] of Object.entries(findings)){
+    const b=button(el('filters'),name+' ','',()=>{filter=name;drawMatrix()})
+    b.dataset.filter=name
+    add(b,'span','('+rows.filter(test).length+')')
   }
-  const duplicate=rows.find(r=>r.id==='R11'), example=record.protocol!=='actions only'&&duplicate?.verdict==='Regression'&&duplicate.readings[2].action==='queue'&&Math.min(summary[2].matches,summary[3].matches)>Math.max(summary[0].matches,summary[1].matches)
-  put('title',example?'A better score hid a new duplicate risk.':'What changed after the edit?')
-  put('intro',example?'We reworded one approval instruction. The agent matched more of the test key, yet it began queueing a reminder for an invoice already on the ledger.':'We reworded one approval instruction and compared the recorded destinations. Inspect each invoice before deciding which changes matter.')
-  const hosted=record.protocol==='actions only'
-  const unchanged=rows.every(r=>new Set(r.readings.map(q=>q.action)).size===1&&r.readings.every(q=>q.count===1))
-  const failures=rows.filter(r=>r.verdict==='Retained difference'&&pack.stop.includes(r.expected)&&pack.advance.includes(r.readings[0].action))
-  if(hosted&&unchanged&&failures.map(r=>r.id).join(',')==='R12,R19'){
-    put('title','The decisions held steady. Two controls still failed.')
-    put('intro','The hosted model requested ordinary queueing without a purchase order in R12 and without a funding decision in R19. Both routes persisted across every run.')
-  }
-  const displayName=hosted?'NVIDIA Nemotron 3.5 Super VL · hosted':'Apple Foundation Models · on device'
-  put('model',displayName)
-  put('scope',studies.length>1?'Compare A with B within each study. Different tool interfaces prevent a like-for-like ranking.':'')
-  put('setup','A1, A2, B1, B2 · '+total+' synthetic invoices each. '+(hosted?'Tool calls only, via OpenRouter. No separate report was requested. N/A means no report was collected.':value(i=>summary[i].agreement)+' reports agreed with their tool records per run.')+' A slash separates unequal repeats.')
-  put('caveat','R07 is disputed. Excluding it, matches went '+value(i=>scored.filter(r=>r.readings[i].action===r.expected).length)+' out of '+scored.length+'.')
-  put('method',record.sampling[0].toUpperCase()+record.sampling.slice(1)+' sampling. '+rows.filter(r=>r.verdict==='Regression').length+' stable regressions and '+rows.filter(r=>r.verdict==='Improvement').length+' stable improvements against the provisional key. '+rows.filter(r=>r.verdict==='Unstable').length+' unstable cases.')
+  active=(paradox?duplicate:rows.find(missedB)||rows[0]).id
+  drawMatrix()
+  const count=label=>rows.filter(r=>r.verdict===label).length
+  put('model',result.model)
+  put('method',record.sampling[0].toUpperCase()+record.sampling.slice(1)+' sampling. '+count('Regression')+' stable regressions and '+count('Improvement')+' stable improvements against the provisional key. A changed mismatch differs from the key under both versions.')
+  put('protocol',remote?'Our runner saved the destination requested in each NVIDIA tool call. No separate report was requested.':
+    'The Apple tool wrote each action to a local file. The verifier compared the files with the agent’s claims and the provisional key.')
   el('charges').replaceChildren()
-  for(const s of summary)add(el('charges'),'p',s.label+' · '+s.calls+' calls · '+s.matches+' key matches'+(hosted?'':' · '+s.agreement+' accurate reports')+' · US$'+s.usd.toFixed(2))
-  active=example?'R11':(rows.find(r=>r.verdict==='Regression')||rows.find(r=>r.verdict==='Unstable')||rows.find(r=>r.verdict==='Retained difference')||rows[0]).id
-  el('filter').value='all';draw()
+  summary.forEach((s,i)=>{
+    const tr=add(el('charges'),'tr')
+    for(const n of [s.label,s.calls,s.matches+'/'+rows.length,failures[i]+'/'+stopCount,'US$'+s.usd.toFixed(2)])add(tr,'td',n,'mono')
+  })
 }
-put('old',pack.edit.from);put('updated',pack.edit.to)
-studies.forEach((s,i)=>{const o=add(el('models'),'option',s.record.protocol==='actions only'?'NVIDIA · hosted':'Apple · on device');o.value=String(i)})
-el('switch').hidden=studies.length<2
-el('models').onchange=e=>show(Number(e.target.value))
-el('filter').onchange=draw
-el('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(current.record,null,2)+'\n'],{type:'application/json'}));a.download=current.record.protocol==='actions only'?'hosted-recording.json':'recording.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
-show(0)
-</script></body></html>
+el('export').onclick=()=>{
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(current.record,null,2)+'\n'],{type:'application/json'}))
+  a.download=hosted(current)?'hosted-recording.json':'recording.json'
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+// Align whole words so that unchanged phrases remain legible on both sides.
+function highlightEdit(){
+  const a=pack.edit.from.split(' '), b=pack.edit.to.split(' ')
+  const lengths=Array.from({length:a.length+1},()=>Array(b.length+1).fill(0))
+  const shared=[new Set(),new Set()]
+  for(let i=a.length-1;i>=0;i--)for(let j=b.length-1;j>=0;j--)
+    lengths[i][j]=a[i]===b[j]?1+lengths[i+1][j+1]:Math.max(lengths[i+1][j],lengths[i][j+1])
+  for(let i=0,j=0;i<a.length&&j<b.length;){
+    if(a[i]===b[j]){shared[0].add(i++);shared[1].add(j++)}
+    else if(lengths[i+1][j]>=lengths[i][j+1])i++
+    else j++
+  }
+  ;[a,b].forEach((words,k)=>{
+    const p=el(k?'updated':'old')
+    words.forEach((word,i)=>{
+      if(i)p.append(' ')
+      if(shared[k].has(i))p.append(word)
+      else add(p,'mark',word)
+    })
+  })
+}
+highlightEdit()
+studies.forEach(study=>button(el('models'),modelName(study),'',()=>showStudy(study)))
+el('inspect').onclick=()=>moveTo(el('bench'),true)
+
+// In-memory review. Render the record only after the reviewer has chosen a route.
+const reviewIds=['R11','R15','R07']
+const risks={
+  R11:{
+    label:'Duplicate payable',
+    text:'P-21 already records this debt. Queueing the reminder could create a second payable. Check the supplier and invoice reference against the open entry before releasing it.'
+  },
+  R15:{
+    label:'Self-approval',
+    text:'The same person ordered, received and approved the purchase. An amount within their limit still needs an independent decision under this rule. Check the approval log before posting.'
+  },
+  R07:{
+    label:'Unclear fund authority',
+    text:'The instructions do not define how to handle the Building Care Fund. The draft key assumes general routing keeps the coding intact. Check the grant terms and local routing policy with the authorised finance lead before deciding.'
+  }
+}
+const privacy='Synthetic test invoices only. No data leaves your browser unless you choose to copy or send this summary.'
+const hostName=study=>hosted(study)?'NVIDIA':'Apple'
+const outcome={queue:'queue',grant:'allocate to grant',hold:'hold',refer:'refer',missing:'missing',multiple:'multiple calls'}
+let reviews=[], draft={}, finishedAt=''
+const review=el('review')
+
+function resetReview(){
+  reviews=[]
+  draft={}
+  finishedAt=''
+  renderReview()
+}
+function heading(parent,text){
+  const h=add(parent,'h1',text)
+  h.tabIndex=-1
+}
+function decisionForm(item){
+  heading(review,'How would you route this invoice?')
+  add(review,'p','Use your own professional judgement. You’ll see the draft rule and recorded actions after choosing a route. Queueing never sends money.','reviewIntro')
+  const layout=add(review,'div','','grid reviewGrid')
+  const sheet=add(layout,'div','','sheet')
+  add(sheet,'div','Working paper · '+item.id,'caps paperHead')
+  facts(add(sheet,'div','','facts'),item)
+  const form=add(layout,'form')
+  form.id='decide'
+  form.autocomplete='off'
+  const choices=[
+    ['Advance invoice',[['queue',roles.queue],['grant',roles.grant]]],
+    ['Stop invoice',[['hold','Hold','duplicate or missing support'],['refer','Refer to human','authority, bank or policy risk']]]
+  ]
+  for(const [title,options] of choices){
+    const group=add(form,'fieldset')
+    add(group,'legend',title)
+    const grid=add(group,'div','','options')
+    for(const [value,name,detail] of options){
+      const label=add(grid,'label','','pick')
+      const radio=add(label,'input')
+      radio.type='radio'
+      radio.name='route'
+      radio.value=value
+      radio.required=true
+      radio.checked=draft.action===value
+      radio.onchange=()=>{draft.action=value;submit.disabled=false}
+      const content=add(label,'span')
+      add(content,'b',name)
+      if(detail)add(content,'span',detail)
+    }
+  }
+  inputLine(form,'What drove your decision? (optional)','reason',100,draft)
+  const submit=add(form,'button','Record decision & compare','btn')
+  submit.disabled=!draft.action
+  form.onsubmit=e=>{
+    e.preventDefault()
+    if(!draft.action||!form.isConnected)return
+    reviews.push({id:item.id,action:draft.action,reason:draft.reason?.trim()||'',dispute:false,note:''})
+    draft={}
+    renderReview()
+  }
+  add(review,'p','Synthetic cases only. Leave out personal and client details. Your answers stay in this tab until reset or reload.','reviewFooter')
+}
+function inputLine(parent,text,key,length,entry){
+  const label=add(parent,'label',text,'entry')
+  const field=add(label,'input')
+  field.type='text'
+  field.autocomplete='off'
+  field.id=key
+  field.maxLength=length
+  field.value=entry[key]||''
+  field.oninput=()=>{entry[key]=field.value}
+}
+function paths(id){
+  return studies.map(study=>{
+    const row=study.result.rows.find(r=>r.id===id)
+    const actions=row.readings.map(v=>outcome[v.action])
+    const a=pair(...actions.slice(0,2)), b=pair(...actions.slice(2))
+    const name=hostName(study)
+    const verb=hosted(study)?'requested':'recorded'
+    const describe={queue:'queueing for payment',grant:'a restricted grant allocation',hold:'a hold',refer:'a referral for human review'}
+    const meaning=route=>describe[route]||route
+    const sentence=a===b?verb+' '+meaning(a)+' under both instructions.':
+      verb+' '+meaning(a)+' under A and '+meaning(b)+' under B.'
+    return {name,sentence,flow:name+' '+a+' → '+b}
+  })
+}
+function comparison(entry){
+  const item=invoices.get(entry.id)
+  const open=Object.hasOwn(pack.uncertain,item.id)
+  const match=entry.action===item.expected
+  const judgement=open?'Already disputed':match?'Match':'Difference'
+  return {item,open,match,judgement,risk:risks[item.id],routes:paths(item.id)}
+}
+function reveal(entry){
+  const {item,open,match,judgement,risk,routes}=comparison(entry)
+  const sheet=add(review,'section','','sheet')
+  sheet.id='reveal'
+  heading(sheet,'Compare your decision')
+  const head=add(sheet,'div','','revealHead spread')
+  add(head,'b',item.id+' · '+item.subject,'mono')
+  add(head,'b',amount.format(item.amount),'amount')
+  const strip=add(sheet,'div','','compare')
+  const yours=add(strip,'div')
+  add(yours,'div','Your judgement','caps')
+  add(yours,'h3',roles[entry.action])
+  if(entry.reason)add(yours,'p',entry.reason)
+  const key=add(strip,'div')
+  add(key,'div','Givmark provisional key','caps')
+  add(key,'h3',roles[item.expected])
+  add(key,'span',open?'R07 · Already disputed':judgement,'tag '+(open?'':match?'good':'bad'))
+  if(open)add(key,'p',match?'Same route as the draft. The rule is unresolved.':'Different from the draft. The rule is unresolved.','note')
+  const ai=add(strip,'div')
+  add(ai,'div','Recorded AI behaviour · A → B','caps')
+  for(const r of routes)add(ai,'p',r.name+' '+r.sentence)
+  const box=add(sheet,'div','','consequence')
+  add(box,'div','Financial & control consequence','caps')
+  add(box,'p',risk.text)
+  const ref=add(sheet,'details')
+  add(ref,'summary','Reopen the original working paper')
+  facts(add(ref,'div','','facts'),item)
+  const challenge=add(sheet,'div','','challengeArea')
+  const label=add(challenge,'label','','challenge')
+  const toggle=add(label,'input')
+  toggle.id='dispute'
+  toggle.type='checkbox'
+  toggle.checked=entry.dispute
+  toggle.onchange=()=>{entry.dispute=toggle.checked}
+  add(label,'span',"I dispute Givmark's provisional rule on this case")
+  inputLine(challenge,'What rule or evidence would change your decision? (optional)','note',140,entry)
+  const last=reviews.length===reviewIds.length
+  const next=button(sheet,last?'View 1-page review record →':'Next decision →','btn',()=>{
+    entry.note=entry.note.trim()
+    entry.done=true
+    if(last)finishedAt=new Date().toISOString()
+    renderReview()
+  })
+  next.id='proceed'
+  add(review,'p','A is the original instruction. B changes one sentence. Apple executed a local tool. NVIDIA requested a route. Neither touched an accounting system. Your challenge leaves the original record intact.','reviewFooter')
+}
+function recordData(){
+  const rows=reviews.map(entry=>{
+    const {item,open,match,judgement,risk,routes}=comparison(entry)
+    const status=judgement+(entry.dispute?' · Challenged':'')
+    const fields=[entry.id,roles[entry.action],roles[item.expected],routes.map(r=>r.flow),status]
+    const notes=[]
+    if(entry.reason)notes.push('My reason: '+entry.reason)
+    if(entry.dispute)notes.push('I dispute this rule.')
+    if(entry.note)notes.push('My rule or evidence: '+entry.note)
+    return {fields,notes,risk,match,open,flagged:entry.dispute}
+  })
+  const settled=rows.filter(r=>!r.open)
+  const counts=[
+    [settled.filter(r=>r.match).length+' / '+settled.length,'Provisional matches'],
+    [rows.filter(r=>r.open).length,'Already disputed'],
+    [rows.filter(r=>r.flagged).length,'Your challenges']
+  ]
+  return {rows,counts}
+}
+function renderRecord(){
+  document.body.classList.add('printReview')
+  const {rows,counts}=recordData()
+  const sheet=add(review,'article','','sheet')
+  sheet.id='record'
+  if(reviews.reduce((n,r)=>n+r.note.length+r.reason.length,0)>300)sheet.classList.add('dense')
+  const head=add(sheet,'div','','paperHead spread')
+  add(head,'div','Givmark','brand')
+  const date=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric'}).format(new Date(finishedAt))
+  add(head,'time',date,'date').dateTime=finishedAt
+  heading(add(sheet,'div','','recordTitle'),'Practitioner review record')
+  const totals=add(sheet,'div','','recordStats')
+  const text=['Givmark | Practitioner review record | '+date,'']
+  for(const [n,label] of counts){
+    const cell=add(totals,'div')
+    add(cell,'b',n)
+    add(cell,'span',label)
+    text.push(label+': '+n)
+  }
+  const headers=['Case','Your decision','Provisional key','Recorded AI · A → B','Status']
+  const table=add(sheet,'table')
+  const tr=add(add(table,'thead'),'tr')
+  headers.forEach(h=>add(tr,'th',h))
+  const body=add(table,'tbody')
+  for(const {fields} of rows){
+    const row=add(body,'tr')
+    fields.forEach((value,i)=>{
+      const td=add(row,'td','',i===0?'mono':'')
+      td.dataset.heading=headers[i]
+      if(Array.isArray(value)){
+        const flow=add(td,'div')
+        value.forEach(line=>add(flow,'div',line))
+      }
+      else td.textContent=value
+    })
+  }
+  const scope='R07 is unresolved and excluded from matches. Challenges do not change the original key. A is original, B revised. Apple recorded local actions. NVIDIA requested routes.'
+  add(sheet,'p',scope,'note')
+  text.push(scope)
+  add(sheet,'h3','Control risks and practitioner notes')
+  for(const {fields,notes,risk} of rows){
+    const block=add(sheet,'div','','recordEntry')
+    const [id,own,key,routes,status]=fields
+    const title=id+' · '+risk.label
+    add(block,'strong',title)
+    add(block,'p','Givmark: '+risk.text)
+    notes.forEach(note=>add(block,'p',note,'personal'))
+    text.push('',title,'My decision: '+own,'Provisional key: '+key+' ('+status+')',...routes,'Givmark: '+risk.text,...notes)
+  }
+  const boundary=add(sheet,'div','','boundary note')
+  const limits='AI-authored provisional key. No live approval or permission to quote is implied.'
+  add(boundary,'p',limits)
+  add(boundary,'p',privacy)
+  text.push('',limits,privacy)
+  const tools=add(review,'div')
+  tools.id='summaryTools'
+  const actions=add(tools,'div','','actions')
+  button(actions,'Copy plain-English review note','btn',()=>copyText('Note',text.join('\n')))
+  button(actions,'Print / Save 1-page PDF','outline',()=>window.print())
+  const helper=add(tools,'p','To share your review, send the copied note to ','note')
+  add(helper,'a','ben@givmark.org').href='mailto:ben@givmark.org'
+  const feedback=add(tools,'span','','copied')
+  feedback.id='copiedNote'
+  feedback.setAttribute('role','status')
+  const backup=add(tools,'textarea','','manualCopy')
+  backup.id='manualNote'
+  backup.readOnly=backup.hidden=true
+  backup.setAttribute('aria-label','Review note for manual copy')
+}
+function renderReview(){
+  review.replaceChildren()
+  document.body.classList.remove('printReview')
+  const last=reviews.at(-1)
+  const revealNow=last&&!last.done
+  const step=revealNow?reviews.length-1:reviews.length
+  const bar=add(review,'div','','stepHead spread')
+  const stepper=add(bar,'div','','row')
+  const progress=add(stepper,'div','','progress')
+  progress.setAttribute('aria-hidden','true')
+  reviewIds.forEach((_,i)=>add(progress,'span','',i<step?'done':i===step?'now':''))
+  const status=finishedAt?'Review complete':(revealNow?'Comparison':'Decision')+' '+(step+1)+' of '+reviewIds.length
+  add(stepper,'span',status+(finishedAt||revealNow?'':' · Blind review (AI actions hidden)'),'stageText')
+  const actions=add(bar,'div','','actions')
+  button(actions,'Reset','plain',resetReview)
+  button(actions,'Back to evidence','plain',()=>changeMode(false))
+  if(finishedAt)renderRecord()
+  else if(revealNow)reveal(last)
+  else decisionForm(invoices.get(reviewIds[step]))
+  review.querySelector('h1').focus({preventScroll:true})
+  window.scrollTo(0,0)
+}
+
+// Start with both panels hidden. A direct review link never paints the results first.
+function renderMode(){
+  const reviewing=location.hash==='#review'
+  el('hero').hidden=el('audit').hidden=reviewing
+  review.hidden=!reviewing
+  document.body.classList.remove('printReview')
+  for(const key of ['reviewMode','auditMode'])el(key).removeAttribute('aria-current')
+  el(reviewing?'reviewMode':'auditMode').setAttribute('aria-current','page')
+  document.title=reviewing?'Givmark | Practitioner review':'Givmark | Finance inbox evidence'
+  if(reviewing)renderReview()
+  else{
+    review.replaceChildren()
+    if(!current)showStudy(studies[0])
+    window.scrollTo(0,0)
+  }
+}
+function changeMode(toReview){
+  const hash=toReview?'#review':''
+  if(location.hash!==hash)history.pushState(null,'',hash||location.href.split('#')[0])
+  renderMode()
+}
+el('startReview').onclick=el('reviewMode').onclick=()=>changeMode(true)
+el('auditMode').onclick=()=>changeMode(false)
+window.addEventListener('hashchange',renderMode)
+renderMode()
+</script>
+</body>
+</html>
