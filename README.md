@@ -1,6 +1,6 @@
 # Givmark | Can a better score conceal a weaker control?
 
-**Yes, in this synthetic experiment.** After a one-sentence approval instruction edit, an on-device agent matched more of the provisional key but began queueing a reminder for an existing payable. Download the repository and open [index.html](index.html) in a browser. Start with R11, then inspect R06 and R20. No server, sign-in or API key is required.
+**Yes, in this synthetic experiment.** After a one-sentence approval instruction edit, an on-device agent matched more of the provisional key but began queueing a reminder for an existing payable. [Open the interactive comparison](https://givmark-org.github.io/givmark/) or download this repository and open index.html locally. Start with R11, then inspect R06 and R20. No server, sign-in or API key is required.
 
 ## Why this matters
 
